@@ -66,22 +66,6 @@
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
     },
     {
-      "uid": "82357867",
-      "title": {
-        "fr": "Breizh love"
-      },
-      "description": {
-        "fr": "Samedi 28 novembre, 16h30 Parlons d'amour, d'histoires parfois heureuses et parfois tragiques, d'amours partagés ou inavoués, dans les collections du musée. Entre les mariages successifs d'Anne de Bretagne, les grossesses miraculeuses grâce aux menhirs, et le cardiotaphe de Louise de Quengo, la Bretagne a connu son lot d'histoires d'amours. Découvrez celles qui sont cachées dans nos collections."
-      },
-      "start": "2026-11-28T16:30:00",
-      "end": "2026-11-28T17:00:00",
-      "location": {
-        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/77f29e5e385b4db695e2c04e5e201f1b.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/82357867_breizh-love"
-    },
-    {
       "uid": "43417040",
       "title": {
         "fr": "Bulle en tête, l’histoire de Lubin"
@@ -146,22 +130,6 @@
       "link": "https://openagenda.com/dcl/events/24877342_culture-ou-en-es-tu-avec-le-politique"
     },
     {
-      "uid": "83500217",
-      "title": {
-        "fr": "Le Serment d'Europe, Wajdi Mouawad"
-      },
-      "description": {
-        "fr": "23 septembre - 28 novembre Au Théâtre National de Bretagne. ​ ​ Europe a 8 ans : elle assiste à un massacre, et sans le vouloir y prend part. 75 ans plus tard, une enquête rouvre les traces du passé. Europe doit témoigner. ​Pour retrouver les témoins, pour éclairer ce qui fut tu, Europe doit aujourd’hui parler. Mais comment affronter ce que l’on a enfoui ? Comment faire face à ce que l’on n’a jamais pu nommer ? Où sommes-nous ? Dans un présent composé où les lieux se superposent, où les époques cohabitent. Qui sont-ils ? Des femmes et des hommes surgis comme des figures de la nuit, traversées par l’héritage de la violence, la culpabilité, le silence. Comment en parler ? En laissant les langues se heurter, se traduire, au cœur d’un même crime. ​Avec cette pièce chorale, Wajdi Mouawad explore la mémoire d’un crime, le poids du silence et la manière dont le traumatisme traverse les âges."
-      },
-      "start": "2026-09-23T20:30:00",
-      "end": "2026-11-28T22:50:00",
-      "location": {
-        "name": "Hors les murs - Les Champs Libres - 10 Cours des Alliés  - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/7c6a31ca6b8a46f3baf07f3214ca882e.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/83500217_le-serment-deurope-3662849"
-    },
-    {
       "uid": "91878811",
       "title": {
         "fr": "En tierra"
@@ -192,22 +160,6 @@
       },
       "image": "https://img.openagenda.com/main/2c9a993c34234f8c96a0af9a3aa45f22.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/58877818_relicto"
-    },
-    {
-      "uid": "27043227",
-      "title": {
-        "fr": "La Bonga"
-      },
-      "description": {
-        "fr": "Samedi 28 novembre, 16h30 Ayant reçu des menaces de mort de paramilitaires d’extrême-droite, la communauté marronne de La Bonga (Colombie) a fui son village. 20 ans plus tard, ses membres entament une marche symbolique dans les jungles de la région caribéenne de la Colombie pour redonner vie à ce lieu où ils étaient chez eux et qui n’existe plus que dans leurs souvenirs. ​ ​Un doc du dimanche suivie d'une rencontre avec Bibata Uribe , programmatrice de cinéma latino-américain. Dans le cadre du festival le Mois du Doc, en partenariat avec Comptoir du doc. ​ ​(un film de Canela Reyes et Sebastián Pinzón-Silva, 1h17, 2023, Colombie, États-Unis, Jarana Cine, vostfr)."
-      },
-      "start": "2026-11-28T16:30:00",
-      "end": "2026-11-28T18:30:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/cdb45a6dadba4635b2971bb112b7d87d.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/27043227_la-bonga"
     },
     {
       "uid": "9683303",
@@ -320,6 +272,54 @@
       },
       "image": null,
       "link": "https://openagenda.com/bib/events/4146535_lecture-de-ouf-signees"
+    },
+    {
+      "uid": "25278666",
+      "title": {
+        "fr": "Les Romains d'Armorique"
+      },
+      "description": {
+        "fr": "Samedi 12 décembre, 16h30 **Qui étaient les Romains vivant en Armorique durant l’Antiquité ? Les «** vrais » Romains originaires de l’Italie et des bords de la Méditerranée étaient-ils nombreux ? ** Jean-Yves Eveillard, maître de conférences d’histoire ancienne à l’université de Bretagne-Occidentale (Brest), explore la présence romaine en Armorique et dresse ainsi un portrait inédit de la société armoricaine, révélant aussi bien les notables que les artisans, marins ou simples citoyens, dans leurs métiers et croyances. Son ouvrage Romains d’Armorique (Éditions Skol Vreizh, 2025) a obtenu le Prix du livre d’histoire de Bretagne en 2025. En partenariat avec Bretagne Culture Diversité.**"
+      },
+      "start": "2026-12-12T16:30:00",
+      "end": "2026-12-12T17:30:00",
+      "location": {
+        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/333f5c6863ba401dad2c651f833717b7.base.image.jpg",
+      "link": "https://openagenda.com/mdb/events/25278666_les-romains-darmorique"
+    },
+    {
+      "uid": "23945051",
+      "title": {
+        "fr": "Projection en audio-description"
+      },
+      "description": {
+        "fr": "25 septembre - 11 décembre, certains vendredis Projection de films Un vendredi par mois, profitez d'une séance de cinéma en audio-description, accessible aux aveugles et malvoyants. Au programme : une sélection de films français récents. Pour connaître la programmation, adressez-vous à l'accueil."
+      },
+      "start": "2026-09-25T15:00:00",
+      "end": "2026-12-11T17:00:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/23945051_projection-en-audio-description"
+    },
+    {
+      "uid": "37028623",
+      "title": {
+        "fr": "Pick me, choose me, love me"
+      },
+      "description": {
+        "fr": "Mercredi 16 décembre, 18h30 _Toi, t’es pas comme les autres filles_ : est-ce vraiment un compliment ? Maud Le Rest , journaliste et autrice d'un livre du même nom aux éditions La Meute, vient discuter des \"pick-me\" : ces comportements qui consistent à dénigrer d’autres femmes pour mieux se démarquer auprès des hommes. L’occasion d’interroger des réflexes parfois bien ancrés, mais aussi d’explorer ce qui rapproche les femmes : la sororité et l’amitié. ​ ​Rencontre suivie d’une séance de dédicaces avec la librairie Comment dire. ​"
+      },
+      "start": "2026-12-16T18:30:00",
+      "end": "2026-12-16T19:30:00",
+      "location": {
+        "name": "Café des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/37028623_pick-me-choose-me-love-me"
     }
   ]
 }
