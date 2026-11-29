@@ -130,38 +130,6 @@
       "link": "https://openagenda.com/dcl/events/24877342_culture-ou-en-es-tu-avec-le-politique"
     },
     {
-      "uid": "91878811",
-      "title": {
-        "fr": "En tierra"
-      },
-      "description": {
-        "fr": "Dimanche 29 novembre, 16h45 À San Felipe, un village d’Amazonie colombienne, les habitants passent leurs journées à attendre l’arrivée hasardeuse du DC-3, un vieil avion. Il est leur seul lien avec le reste du pays. À des milliers de kilomètres du village, la propriétaire du mythique appareil mène un combat désespéré contre l’administration pour qu’il reste en vol. ​ ​Un doc du dimanche suivi d'une rencontre avec Simón Uribe , le réalisateur (en visio). ​ ​Dans le cadre du festival le Mois du Doc, en partenariat avec Comptoir du doc (un film de Simón Uribe, 1h20, 2025, Colombie, France, STANK et Vice Versa, vostfr)."
-      },
-      "start": "2026-11-29T16:45:00",
-      "end": "2026-11-29T18:45:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/c2f3c10946e145a1bf8cebf0be1fdd2d.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/91878811_en-tierra"
-    },
-    {
-      "uid": "58877818",
-      "title": {
-        "fr": "Relicto"
-      },
-      "description": {
-        "fr": "Dimanche 29 novembre, 14h15 À 105 ans, Sixto Muñoz, dernier survivant du peuple Tinigua, a décidé de quitter sa cabane au bord de la lagune, dans l’Amazonie colombienne pour réaliser son dernier voyage. 4 ans plus tard, Guillermo Quintero, le réalisateur, part à la recherche de cet ultime dépositaire d’une langue et d’une culture autochtones. Il rencontre celles et ceux qui ont croisé sa route, ravivant l’imaginaire collectif qu’il continue de susciter.​​ ​ ​Un doc du dimanche suivi d'une rencontre avec Guillermo Quintero , réalisateur (en visio). ​ ​Dans le cadre du festival le Mois du Doc, en partenariat avec Comptoir du doc (un film de Guillermo Quintero, 1h37, 2026, France, Colombie, STANK et Palindroma, vostfr)."
-      },
-      "start": "2026-11-29T14:15:00",
-      "end": "2026-11-29T16:30:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/25686c51642045458a8d0462895c990a.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/58877818_relicto"
-    },
-    {
       "uid": "9683303",
       "title": {
         "fr": "RDV4C Japonais"
@@ -320,6 +288,38 @@
       },
       "image": null,
       "link": "https://openagenda.com/dcl/events/37028623_pick-me-choose-me-love-me"
+    },
+    {
+      "uid": "5423950",
+      "title": {
+        "fr": "Les vidéos du mercredi"
+      },
+      "description": {
+        "fr": "21 octobre 2026 - 28 avril 2027, certains mercredis Une projection dédiée au jeune public (à partir de 3 ans). Des films d'animation et des courts métrages pour faire rêver les enfants. Une sélection de films réalisée par les bibliothécaires spécialistes du cinéma jeunesse vous est proposée au 6ème étage de la bibliothèque."
+      },
+      "start": "2026-10-21T10:30:00",
+      "end": "2027-04-28T11:15:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/a0fc955064874f2f9ec3c87c208f1e94.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
+    },
+    {
+      "uid": "46561996",
+      "title": {
+        "fr": "Les vidéos du mercredi"
+      },
+      "description": {
+        "fr": "2 septembre 2026 - 16 juin 2027, certains mercredis Une projection dédiée au jeune public (à partir de 3 ans). Des films d'animation et des courts métrages pour faire rêver les enfants. Une sélection de films réalisée par les bibliothécaires spécialistes du cinéma jeunesse vous est proposée au 6ème étage de la bibliothèque."
+      },
+      "start": "2026-09-02T15:30:00",
+      "end": "2027-06-16T16:15:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/3cecc0576124499d960aa91937075478.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/46561996_les-videos-du-mercredi-7477525"
     }
   ]
 }
