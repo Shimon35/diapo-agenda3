@@ -2,22 +2,6 @@
   "total": 20,
   "events": [
     {
-      "uid": "8615113",
-      "title": {
-        "fr": "Visite de l'exposition Fourmis interprété en LSF"
-      },
-      "description": {
-        "fr": "Jeudi 10 décembre, 17h30 Visite interprétée en LSF Du sous-sol à la cime des arbres, les fourmis peuplent notre environnement et sont plusieurs millions de milliards d’individus sur Terre ! Mais, c’est quoi une fourmi ? Cette exposition vous présente cet insecte et ses incroyables comportements collectifs : sa fascinante organisation, l’importance de son rôle dans les écosystèmes et son pouvoir d’adaptabilité. Apparues il y a 120 millions d’années, les fourmis ont un ancêtre commun avec les guêpes. Aujourd’hui très nombreuses, elles se sont développées dans le monde entier et sont présentes sur toutes les terres émergées de la planète."
-      },
-      "start": "2026-12-10T17:30:00",
-      "end": "2026-12-10T18:30:00",
-      "location": {
-        "name": "Espace des sciences - Salles d'exposition - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/432d63d6408a4fc3abbb5cca443aa675.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/8615113_visite-de-lexposition-fourmis-interprete-en-lsf"
-    },
-    {
       "uid": "54168252",
       "title": {
         "fr": "De Condate à Rennes"
@@ -32,6 +16,118 @@
       },
       "image": null,
       "link": "https://openagenda.com/mdb/events/54168252_de-condate-a-rennes"
+    },
+    {
+      "uid": "9683303",
+      "title": {
+        "fr": "RDV4C Japonais"
+      },
+      "description": {
+        "fr": "17 septembre 2026 - 17 juin 2027, certains jeudis Les RDV4C (Convivialité • Coopération • Capacités • Communs) ​ ​Se donner rendez-vous aux Champs Libres pour le plaisir de partager des savoirs (et un bon moment ensemble). Débutants ou confirmés, venez parler en japonais et en français avec nous ! 初心者でも上級者でも、日本語とフランス語で一緒に話しましょう！"
+      },
+      "start": "2026-09-17T12:30:00",
+      "end": "2027-06-17T14:30:00",
+      "location": {
+        "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/rdv4c/events/9683303_rdv4c-japonais"
+    },
+    {
+      "uid": "4146535",
+      "title": {
+        "fr": "Lecture de ouf signées"
+      },
+      "description": {
+        "fr": "17 octobre - 5 décembre, certains samedis Lectures bilingues d'albums jeunesse en LSF et en français. L'association l'Avide (Arts visuels et découvertes) et la bibliothèque des Champs libres vous proposent une lecture bilingue d'albums jeunesse en LSF et en français. Venez découvrir ces histoires signées et lues en duo. À partir de 4 ans."
+      },
+      "start": "2026-10-17T15:00:00",
+      "end": "2026-12-05T15:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/bib/events/4146535_lecture-de-ouf-signees"
+    },
+    {
+      "uid": "23945051",
+      "title": {
+        "fr": "Projection en audio-description"
+      },
+      "description": {
+        "fr": "25 septembre - 11 décembre, certains vendredis Projection de films Un vendredi par mois, profitez d'une séance de cinéma en audio-description, accessible aux aveugles et malvoyants. Au programme : une sélection de films français récents. Pour connaître la programmation, adressez-vous à l'accueil."
+      },
+      "start": "2026-09-25T15:00:00",
+      "end": "2026-12-11T17:00:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/23945051_projection-en-audio-description"
+    },
+    {
+      "uid": "37028623",
+      "title": {
+        "fr": "Pick me, choose me, love me"
+      },
+      "description": {
+        "fr": "Mercredi 16 décembre, 18h30 _Toi, t’es pas comme les autres filles_ : est-ce vraiment un compliment ? Maud Le Rest , journaliste et autrice d'un livre du même nom aux éditions La Meute, vient discuter des \"pick-me\" : ces comportements qui consistent à dénigrer d’autres femmes pour mieux se démarquer auprès des hommes. L’occasion d’interroger des réflexes parfois bien ancrés, mais aussi d’explorer ce qui rapproche les femmes : la sororité et l’amitié. ​ ​Rencontre suivie d’une séance de dédicaces avec la librairie Comment dire. ​"
+      },
+      "start": "2026-12-16T18:30:00",
+      "end": "2026-12-16T19:30:00",
+      "location": {
+        "name": "Café des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/37028623_pick-me-choose-me-love-me"
+    },
+    {
+      "uid": "30448176",
+      "title": {
+        "fr": "Les tout P'tits RDV du matin"
+      },
+      "description": {
+        "fr": "23 octobre 2026 - 30 avril 2027, certains vendredis Le Tout p'tit rdv du matin, c'est le rendez-vous des 0-3 ans : lectures, comptines et chansons pour les tout-petits. Sur inscription à l'espace Chez les enfants ou par téléphone au 02 23 40 66 97 sur les heures d'ouverture de la bibliothèque."
+      },
+      "start": "2026-10-23T10:15:00",
+      "end": "2027-04-30T11:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/bib/events/30448176_les-tout-ptits-rdv-du-matin-6046350"
+    },
+    {
+      "uid": "15170415",
+      "title": {
+        "fr": "Permanence d'écrivain public"
+      },
+      "description": {
+        "fr": "10 septembre - 17 décembre, certains jeudis Permanence d'écrivain public Accueil d'une permanence d'écrivain public pour un accompagnement dans le cadre de démarches administratives et rédactionnelles (CV, Mails, Lettres de motivation, Courriers administratifs, Dossiers et projet de vie MDPH et droit des étrangers)"
+      },
+      "start": "2026-09-10T13:00:00",
+      "end": "2026-12-17T18:00:00",
+      "location": {
+        "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/bib/events/15170415_permanence-decrivain-public-6523754"
+    },
+    {
+      "uid": "8615113",
+      "title": {
+        "fr": "Visite de l'exposition Fourmis interprété en LSF"
+      },
+      "description": {
+        "fr": "Jeudi 10 décembre, 17h30 Visite interprétée en LSF Du sous-sol à la cime des arbres, les fourmis peuplent notre environnement et sont plusieurs millions de milliards d’individus sur Terre ! Mais, c’est quoi une fourmi ? Cette exposition vous présente cet insecte et ses incroyables comportements collectifs : sa fascinante organisation, l’importance de son rôle dans les écosystèmes et son pouvoir d’adaptabilité. Apparues il y a 120 millions d’années, les fourmis ont un ancêtre commun avec les guêpes. Aujourd’hui très nombreuses, elles se sont développées dans le monde entier et sont présentes sur toutes les terres émergées de la planète."
+      },
+      "start": "2026-12-10T17:30:00",
+      "end": "2026-12-10T18:30:00",
+      "location": {
+        "name": "Espace des sciences - Salles d'exposition - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/432d63d6408a4fc3abbb5cca443aa675.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/8615113_visite-de-lexposition-fourmis-interprete-en-lsf"
     },
     {
       "uid": "17854259",
@@ -130,22 +226,6 @@
       "link": "https://openagenda.com/dcl/events/24877342_culture-ou-en-es-tu-avec-le-politique"
     },
     {
-      "uid": "9683303",
-      "title": {
-        "fr": "RDV4C Japonais"
-      },
-      "description": {
-        "fr": "17 septembre 2026 - 17 juin 2027, certains jeudis Les RDV4C (Convivialité • Coopération • Capacités • Communs) ​ ​Se donner rendez-vous aux Champs Libres pour le plaisir de partager des savoirs (et un bon moment ensemble). Débutants ou confirmés, venez parler en japonais et en français avec nous ! 初心者でも上級者でも、日本語とフランス語で一緒に話しましょう！"
-      },
-      "start": "2026-09-17T12:30:00",
-      "end": "2027-06-17T14:30:00",
-      "location": {
-        "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/rdv4c/events/9683303_rdv4c-japonais"
-    },
-    {
       "uid": "83824272",
       "title": {
         "fr": "Parlons ciné spécial Travelling et cinéma italien"
@@ -210,22 +290,6 @@
       "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
     },
     {
-      "uid": "4146535",
-      "title": {
-        "fr": "Lecture de ouf signées"
-      },
-      "description": {
-        "fr": "17 octobre - 5 décembre, certains samedis Lectures bilingues d'albums jeunesse en LSF et en français. L'association l'Avide (Arts visuels et découvertes) et la bibliothèque des Champs libres vous proposent une lecture bilingue d'albums jeunesse en LSF et en français. Venez découvrir ces histoires signées et lues en duo. À partir de 4 ans."
-      },
-      "start": "2026-10-17T15:00:00",
-      "end": "2026-12-05T15:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/bib/events/4146535_lecture-de-ouf-signees"
-    },
-    {
       "uid": "25278666",
       "title": {
         "fr": "Les Romains d'Armorique"
@@ -242,38 +306,6 @@
       "link": "https://openagenda.com/mdb/events/25278666_les-romains-darmorique"
     },
     {
-      "uid": "23945051",
-      "title": {
-        "fr": "Projection en audio-description"
-      },
-      "description": {
-        "fr": "25 septembre - 11 décembre, certains vendredis Projection de films Un vendredi par mois, profitez d'une séance de cinéma en audio-description, accessible aux aveugles et malvoyants. Au programme : une sélection de films français récents. Pour connaître la programmation, adressez-vous à l'accueil."
-      },
-      "start": "2026-09-25T15:00:00",
-      "end": "2026-12-11T17:00:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/23945051_projection-en-audio-description"
-    },
-    {
-      "uid": "37028623",
-      "title": {
-        "fr": "Pick me, choose me, love me"
-      },
-      "description": {
-        "fr": "Mercredi 16 décembre, 18h30 _Toi, t’es pas comme les autres filles_ : est-ce vraiment un compliment ? Maud Le Rest , journaliste et autrice d'un livre du même nom aux éditions La Meute, vient discuter des \"pick-me\" : ces comportements qui consistent à dénigrer d’autres femmes pour mieux se démarquer auprès des hommes. L’occasion d’interroger des réflexes parfois bien ancrés, mais aussi d’explorer ce qui rapproche les femmes : la sororité et l’amitié. ​ ​Rencontre suivie d’une séance de dédicaces avec la librairie Comment dire. ​"
-      },
-      "start": "2026-12-16T18:30:00",
-      "end": "2026-12-16T19:30:00",
-      "location": {
-        "name": "Café des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/37028623_pick-me-choose-me-love-me"
-    },
-    {
       "uid": "5423950",
       "title": {
         "fr": "Les vidéos du mercredi"
@@ -288,38 +320,6 @@
       },
       "image": "https://img.openagenda.com/main/6ad7ae2e7afc4a7fb1b2d3cbc4eb6255.base.image.jpg",
       "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
-    },
-    {
-      "uid": "46561996",
-      "title": {
-        "fr": "Les vidéos du mercredi"
-      },
-      "description": {
-        "fr": "2 septembre 2026 - 16 juin 2027, certains mercredis Une projection dédiée au jeune public (à partir de 3 ans). Des films d'animation et des courts métrages pour faire rêver les enfants. Une sélection de films réalisée par les bibliothécaires spécialistes du cinéma jeunesse vous est proposée au 6ème étage de la bibliothèque."
-      },
-      "start": "2026-09-02T15:30:00",
-      "end": "2027-06-16T16:15:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/c0b70f3a232149b5af020be0782457ca.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/46561996_les-videos-du-mercredi-7477525"
-    },
-    {
-      "uid": "30448176",
-      "title": {
-        "fr": "Les tout P'tits RDV du matin"
-      },
-      "description": {
-        "fr": "23 octobre 2026 - 30 avril 2027, certains vendredis Le Tout p'tit rdv du matin, c'est le rendez-vous des 0-3 ans : lectures, comptines et chansons pour les tout-petits. Sur inscription à l'espace Chez les enfants ou par téléphone au 02 23 40 66 97 sur les heures d'ouverture de la bibliothèque."
-      },
-      "start": "2026-10-23T10:15:00",
-      "end": "2027-04-30T11:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/bib/events/30448176_les-tout-ptits-rdv-du-matin-6046350"
     }
   ]
 }
