@@ -98,38 +98,6 @@
       "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
     },
     {
-      "uid": "53192992",
-      "title": {
-        "fr": "Politique, où en es-tu avec la culture ?"
-      },
-      "description": {
-        "fr": "Vendredi 4 décembre, 16h00 ​À quelques mois des élections présidentielles, la question culturelle reste presque absente des programmes. Pour la remettre au centre, cette rencontre réunit des élus d’instances et de territoires divers et des politologues. Issus de courants de pensée différents, ces invité·es débattront de la place que la culture pourrait et devrait occuper dans les politiques publiques de demain. ​​ Erwan Balanant , député du Finistère du groupe Les Démocrates, Martial Froison , Professeur de l’Université Paris 8, directeur de l’équipe “Histoire, politique et socio-économie des arts, de la culture et de la création”, Sarah Legrain , députée LFI-NUPES de Paris, Sylvie Robert , Sénatrice socialiste d’Ille-et-Vilaine, Réjane Sénac , directrice de recherche CNRS à Sciences Po, rédactrice pour Politis. Modérateur : Olivier Lamm , journaliste Libération ​En partenariat avec les Trans Musicales."
-      },
-      "start": "2026-12-04T16:00:00",
-      "end": "2026-12-04T17:30:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/8e0435502dc64bdda2ca9e72c7d1357c.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/53192992_culture-ou-en-es-tu-avec-la-politique"
-    },
-    {
-      "uid": "24877342",
-      "title": {
-        "fr": "Culture, où en es-tu avec le politique ?"
-      },
-      "description": {
-        "fr": "Vendredi 4 décembre, 14h00 Le secteur culturel est-il en partie responsable du creusement des inégalités sociales en France et par là même de la situation politique du pays ? Les différentes parties de ce faux-procès s’affrontent à partir de leurs expériences et de leurs pratiques. Elles comparent les discours des institutions avec leurs actes, et avec la façon dont une partie de la population les perçoit. ​ Victorien Bornéat , Auteur de L’Exclusion culturelle. Manifeste pour une riposte populaire (Éditions du Faubourg, 2026) Linda Hayford , chorégraphe, danseuse et co-directrice FAIR-E/CCNRB, Corinne Poulain , directrice générale des Champs Libres (Rennes), Claire Sermonne , codirectrice du Nouveau Théâtre Populaire Yann Tiersen , artiste. Modération : Pierre Jacquemain , codirecteur de Politis ​En partenariat avec les Trans Musicales."
-      },
-      "start": "2026-12-04T14:00:00",
-      "end": "2026-12-04T15:30:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/5bc8c4ff5f7a450ab9c2b5b763ec8091.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/24877342_culture-ou-en-es-tu-avec-le-politique"
-    },
-    {
       "uid": "9683303",
       "title": {
         "fr": "RDV4C Japonais"
@@ -320,6 +288,38 @@
       },
       "image": null,
       "link": "https://openagenda.com/bib/events/30448176_les-tout-ptits-rdv-du-matin-6046350"
+    },
+    {
+      "uid": "79717146",
+      "title": {
+        "fr": "Les P'tits RDV du matin"
+      },
+      "description": {
+        "fr": "20 octobre 2026 - 29 avril 2027 Un rendez-vous où découvertes graphiques et ludiques sont proposées par les bibliothécaires. Pour les enfants à partir de 6 ans accompagnés d'un adulte. Sous réserve des places disponibles."
+      },
+      "start": "2026-10-20T10:30:00",
+      "end": "2027-04-29T12:00:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/b06a8bb79a1f4857b8335ba3f8ddf0d8.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/79717146_les-ptits-rdv-du-matin-8071685"
+    },
+    {
+      "uid": "9650816",
+      "title": {
+        "fr": "Conférence-concert avec Arsenal Mikebe ft. HHY"
+      },
+      "description": {
+        "fr": "Samedi 5 décembre, 15h00 Passeurs de sons : l'Afrique, l'Europe et les évolutions d'une transmission musicale. Qui fera découvrir les musiques africaines demain ? D’abord présentée par des récits de voyageurs, dans des expositions coloniales à l’approche « world music », longtemps filtrée par des intermédiaires occidentaux, la musique africaine investit de nouveaux canaux pour se faire entendre dans le monde. ​ Le trio ougandais Arsenal Mikebe transforme les rythmes traditionnels en une musique brute et hypnotique, s’appuyant sur un système de percussions en acier unique au monde. ​ ​Conférence de Laure Togola, responsable des musiques actuelles et du jazz à la Philharmonie de Paris, suivie du concert d’Arsenal Mikebe. ​ ​En partenariat avec les Trans Musicales"
+      },
+      "start": "2026-12-05T15:00:00",
+      "end": "2026-12-05T17:30:00",
+      "location": {
+        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/6edb8343491e47678cfd897756173d44.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/9650816_passeurs-de-sons-lafrique-leurope-et-les-evolutions-dune-transmission-musicale"
     }
   ]
 }
