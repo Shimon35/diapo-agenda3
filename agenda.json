@@ -2,6 +2,22 @@
   "total": 20,
   "events": [
     {
+      "uid": "8615113",
+      "title": {
+        "fr": "Visite de l'exposition Fourmis interprété en LSF"
+      },
+      "description": {
+        "fr": "Jeudi 10 décembre, 17h30 Visite interprétée en LSF Du sous-sol à la cime des arbres, les fourmis peuplent notre environnement et sont plusieurs millions de milliards d’individus sur Terre ! Mais, c’est quoi une fourmi ? Cette exposition vous présente cet insecte et ses incroyables comportements collectifs : sa fascinante organisation, l’importance de son rôle dans les écosystèmes et son pouvoir d’adaptabilité. Apparues il y a 120 millions d’années, les fourmis ont un ancêtre commun avec les guêpes. Aujourd’hui très nombreuses, elles se sont développées dans le monde entier et sont présentes sur toutes les terres émergées de la planète."
+      },
+      "start": "2026-12-10T17:30:00",
+      "end": "2026-12-10T18:30:00",
+      "location": {
+        "name": "Espace des sciences - Salles d'exposition - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/87cd9a71e97948bd8331749885da1c10.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/8615113_visite-de-lexposition-fourmis-interprete-en-lsf"
+    },
+    {
       "uid": "54168252",
       "title": {
         "fr": "De Condate à Rennes"
@@ -16,6 +32,102 @@
       },
       "image": null,
       "link": "https://openagenda.com/mdb/events/54168252_de-condate-a-rennes"
+    },
+    {
+      "uid": "17854259",
+      "title": {
+        "fr": "Exposition Histoire(s) - la visite découverte"
+      },
+      "description": {
+        "fr": "6 décembre 2026 - 2 mai 2027 Cette visite propose une découverte de l’exposition _Histoire(s)_ de Guillaume Herbaut à travers une sélection de photographies. Elle invite à explorer les différentes façons dont le photographe raconte le monde, témoigne des événements qui marquent notre époque et interroge notre rapport à l’Histoire et à la mémoire. Un parcours accessible à tous, privilégiant l'observation, les échanges et la découverte de la démarche du photographe, sans aborder l'ensemble des images les plus sensibles de l'exposition."
+      },
+      "start": "2026-12-06T15:00:00",
+      "end": "2027-05-02T15:45:00",
+      "location": {
+        "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/1dbcd852c5e34aa2bfef555807cfc216.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
+    },
+    {
+      "uid": "81998730",
+      "title": {
+        "fr": "Exposition Histoire(s) - la visite avertie"
+      },
+      "description": {
+        "fr": "29 novembre 2026 - 3 avril 2027 Cette visite propose une découverte intégrale de l’exposition _Histoire(s)_ de Guillaume Herbaut. Elle aborde l’ensemble des séries présentées. À travers les guerres, les catastrophes, la violence, les crises politiques et les récits de résistance, nous explorerons la manière dont le photographe documente les bouleversements du monde et interroge notre rapport à l’actualité, à l’Histoire et à la mémoire. ​Un parcours pour prendre le temps de regarder, comprendre les choix du photographe, échanger et débattre des réalités parfois difficiles que ses images donnent à voir."
+      },
+      "start": "2026-11-29T15:00:00",
+      "end": "2027-04-03T17:15:00",
+      "location": {
+        "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/ca988c6ba6c14960b371228159cacd47.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
+    },
+    {
+      "uid": "43417040",
+      "title": {
+        "fr": "Bulle en tête, l’histoire de Lubin"
+      },
+      "description": {
+        "fr": "Mardi 29 décembre, 14h30, 16h30 Lubin ne veut pas grandir et passe son temps à rêver. Régulièrement, une bulle s’échappe de sa tête, l’entraînant dans des aventures et des péripéties inattendues. À travers une étrange rencontre et des contes populaires d’ici et d’ailleurs, le spectacle montre que les rêves aident à grandir et à s’éveiller. Un spectacle de Matao Rollo. ​ Entrée libre dans la limite des places disponibles."
+      },
+      "start": "2026-12-29T14:30:00",
+      "end": "2026-12-29T17:25:00",
+      "location": {
+        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/ff803a8a8b134dc4aa4ae8c8cc236723.base.image.jpg",
+      "link": "https://openagenda.com/mdb/events/43417040_bulle-en-tete-lhistoire-de-lubin"
+    },
+    {
+      "uid": "43828236",
+      "title": {
+        "fr": "Pause Piano - Spéciale Conservatoire"
+      },
+      "description": {
+        "fr": "Jeudi 25 mars 2027, 12h30 Le rendez-vous des pianistes amateurs. En partenariat avec le Conservatoire de Rennes, cette scène ouverte se transforme en édition spéciale. ​Une pause musicale pleine de surprises ! En partenariat avec le Conservatoire."
+      },
+      "start": "2027-03-25T12:30:00",
+      "end": "2027-03-25T13:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/2559037551564447a0c6ee218c93d4bf.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
+    },
+    {
+      "uid": "53192992",
+      "title": {
+        "fr": "Politique, où en es-tu avec la culture ?"
+      },
+      "description": {
+        "fr": "Vendredi 4 décembre, 16h00 ​À quelques mois des élections présidentielles, la question culturelle reste presque absente des programmes. Pour la remettre au centre, cette rencontre réunit des élus d’instances et de territoires divers et des politologues. Issus de courants de pensée différents, ces invité·es débattront de la place que la culture pourrait et devrait occuper dans les politiques publiques de demain. ​​ Erwan Balanant , député du Finistère du groupe Les Démocrates, Martial Froison , Professeur de l’Université Paris 8, directeur de l’équipe “Histoire, politique et socio-économie des arts, de la culture et de la création”, Sarah Legrain , députée LFI-NUPES de Paris, Sylvie Robert , Sénatrice socialiste d’Ille-et-Vilaine, Réjane Sénac , directrice de recherche CNRS à Sciences Po, rédactrice pour Politis. Modérateur : Olivier Lamm , journaliste Libération ​En partenariat avec les Trans Musicales."
+      },
+      "start": "2026-12-04T16:00:00",
+      "end": "2026-12-04T17:30:00",
+      "location": {
+        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/8e0435502dc64bdda2ca9e72c7d1357c.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/53192992_culture-ou-en-es-tu-avec-la-politique"
+    },
+    {
+      "uid": "24877342",
+      "title": {
+        "fr": "Culture, où en es-tu avec le politique ?"
+      },
+      "description": {
+        "fr": "Vendredi 4 décembre, 14h00 Le secteur culturel est-il en partie responsable du creusement des inégalités sociales en France et par là même de la situation politique du pays ? Les différentes parties de ce faux-procès s’affrontent à partir de leurs expériences et de leurs pratiques. Elles comparent les discours des institutions avec leurs actes, et avec la façon dont une partie de la population les perçoit. ​ Victorien Bornéat , Auteur de L’Exclusion culturelle. Manifeste pour une riposte populaire (Éditions du Faubourg, 2026) Linda Hayford , chorégraphe, danseuse et co-directrice FAIR-E/CCNRB, Corinne Poulain , directrice générale des Champs Libres (Rennes), Claire Sermonne , codirectrice du Nouveau Théâtre Populaire Yann Tiersen , artiste. Modération : Pierre Jacquemain , codirecteur de Politis ​En partenariat avec les Trans Musicales."
+      },
+      "start": "2026-12-04T14:00:00",
+      "end": "2026-12-04T15:30:00",
+      "location": {
+        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/5bc8c4ff5f7a450ab9c2b5b763ec8091.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/24877342_culture-ou-en-es-tu-avec-le-politique"
     },
     {
       "uid": "9683303",
@@ -34,6 +146,70 @@
       "link": "https://openagenda.com/rdv4c/events/9683303_rdv4c-japonais"
     },
     {
+      "uid": "83824272",
+      "title": {
+        "fr": "Parlons ciné spécial Travelling et cinéma italien"
+      },
+      "description": {
+        "fr": "Jeudi 18 février 2027, 17h30 Venez échanger vos coups de cœur et partagez votre amour du cinéma autour de ce rendez-vous convivial et participatif ! Au programme : discussions et bandes-annonces, entre passionnés ou simplement curieux. Pour cette séance spéciale dans le cadre du festival Travelling : un thème : le cinéma italien ! ​Films récents ou cultes, séries, courts métrages, … tous les genres et les époques sont les bienvenus !"
+      },
+      "start": "2027-02-18T17:30:00",
+      "end": "2027-02-18T18:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/6b972857981b46aba79b3a013c2c76bf.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/83824272_parlons-cine-special-travelling-et-cinema-italien"
+    },
+    {
+      "uid": "72157573",
+      "title": {
+        "fr": "La petite visite du musée"
+      },
+      "description": {
+        "fr": "21 octobre - 31 décembre Partez à la découverte d'une Bretagne peuplée d'animaux ! Une visite adaptée aux plus jeunes pour découvrir le musée autrement. Pour les enfants accompagnés de 3 à 5 ans. ​ ​Sans réservation, dans la limite des places disponibles. Tickets à retirer à l'accueil du musée le jour même."
+      },
+      "start": "2026-10-21T10:30:00",
+      "end": "2026-12-31T11:20:00",
+      "location": {
+        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/c8ea0e4cbbd54ba093275fee1b5eac4d.base.image.jpg",
+      "link": "https://openagenda.com/mdb/events/72157573_la-petite-visite-du-musee"
+    },
+    {
+      "uid": "65843416",
+      "title": {
+        "fr": "Championnes !"
+      },
+      "description": {
+        "fr": "Dimanche 24 janvier 2027, 16h00 A Guingamp, l’histoire de la section féminine de football commence en 1971, à l’usine Chaffoteaux de Saint-Brieuc. 50 ans plus tard, Josette, Babette et Boubouche, les pionnières du football féminin en Bretagne, rencontrent la jeune génération. Les jeunes racontent leurs réalités, les anciennes se remémorent les leurs : mêmes résistances, mêmes élans, et la sensation de devoir toujours recommencer le combat, un lien se tisse. ​ Projection suivie d'une rencontre avec la réalisatrice, Morgane Lincy Fercot, Josette André et Isabelle Le Boulch, dite Boubouche, les protagonistes du film. ​ (Morgane LIncy Fercot, 52 min, France, 2026)"
+      },
+      "start": "2027-01-24T16:00:00",
+      "end": "2027-01-24T17:45:00",
+      "location": {
+        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/6e5ab53999984131b6860a76e094af94.base.image.jpg",
+      "link": "https://openagenda.com/mdb/events/65843416_championnes-2075455"
+    },
+    {
+      "uid": "56555908",
+      "title": {
+        "fr": "Une histoire de Bretagne de la Préhistoire à la Révolution"
+      },
+      "description": {
+        "fr": "18 octobre 2026 - 11 juillet 2027 A quelle époque les premières populations s'installent dans la région ? D'où viennent les menhirs ? Qui était Anne de Bretagne ? Pour le découvrir, laissez-vous embarquer dans la riche histoire de la Bretagne, de la Préhistoire à la Révolution."
+      },
+      "start": "2026-10-18T14:30:00",
+      "end": "2027-07-11T17:15:00",
+      "location": {
+        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/b9f85dd83ff149ec858921c575d63602.base.image.jpg",
+      "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
+    },
+    {
       "uid": "4146535",
       "title": {
         "fr": "Lecture de ouf signées"
@@ -48,6 +224,22 @@
       },
       "image": null,
       "link": "https://openagenda.com/bib/events/4146535_lecture-de-ouf-signees"
+    },
+    {
+      "uid": "25278666",
+      "title": {
+        "fr": "Les Romains d'Armorique"
+      },
+      "description": {
+        "fr": "Samedi 12 décembre, 16h30 **Qui étaient les Romains vivant en Armorique durant l’Antiquité ? Les «** vrais » Romains originaires de l’Italie et des bords de la Méditerranée étaient-ils nombreux ? ** Jean-Yves Eveillard, maître de conférences d’histoire ancienne à l’université de Bretagne-Occidentale (Brest), explore la présence romaine en Armorique et dresse ainsi un portrait inédit de la société armoricaine, révélant aussi bien les notables que les artisans, marins ou simples citoyens, dans leurs métiers et croyances. Son ouvrage Romains d’Armorique (Éditions Skol Vreizh, 2025) a obtenu le Prix du livre d’histoire de Bretagne en 2025. En partenariat avec Bretagne Culture Diversité.**"
+      },
+      "start": "2026-12-12T16:30:00",
+      "end": "2026-12-12T17:30:00",
+      "location": {
+        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/8d0a98be2e73437cb615433538a8549d.base.image.jpg",
+      "link": "https://openagenda.com/mdb/events/25278666_les-romains-darmorique"
     },
     {
       "uid": "23945051",
@@ -82,6 +274,38 @@
       "link": "https://openagenda.com/dcl/events/37028623_pick-me-choose-me-love-me"
     },
     {
+      "uid": "5423950",
+      "title": {
+        "fr": "Les vidéos du mercredi"
+      },
+      "description": {
+        "fr": "21 octobre 2026 - 28 avril 2027, certains mercredis Une projection dédiée au jeune public (à partir de 3 ans). Des films d'animation et des courts métrages pour faire rêver les enfants. Une sélection de films réalisée par les bibliothécaires spécialistes du cinéma jeunesse vous est proposée au 6ème étage de la bibliothèque."
+      },
+      "start": "2026-10-21T10:30:00",
+      "end": "2027-04-28T11:15:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/7462b089743f47d0a0f93762051c63b3.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
+    },
+    {
+      "uid": "46561996",
+      "title": {
+        "fr": "Les vidéos du mercredi"
+      },
+      "description": {
+        "fr": "2 septembre 2026 - 16 juin 2027, certains mercredis Une projection dédiée au jeune public (à partir de 3 ans). Des films d'animation et des courts métrages pour faire rêver les enfants. Une sélection de films réalisée par les bibliothécaires spécialistes du cinéma jeunesse vous est proposée au 6ème étage de la bibliothèque."
+      },
+      "start": "2026-09-02T15:30:00",
+      "end": "2027-06-16T16:15:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/4547d9435e914bb09642f0c1210f7ade.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/46561996_les-videos-du-mercredi-7477525"
+    },
+    {
       "uid": "30448176",
       "title": {
         "fr": "Les tout P'tits RDV du matin"
@@ -96,230 +320,6 @@
       },
       "image": null,
       "link": "https://openagenda.com/bib/events/30448176_les-tout-ptits-rdv-du-matin-6046350"
-    },
-    {
-      "uid": "15170415",
-      "title": {
-        "fr": "Permanence d'écrivain public"
-      },
-      "description": {
-        "fr": "10 septembre - 17 décembre, certains jeudis Permanence d'écrivain public Accueil d'une permanence d'écrivain public pour un accompagnement dans le cadre de démarches administratives et rédactionnelles (CV, Mails, Lettres de motivation, Courriers administratifs, Dossiers et projet de vie MDPH et droit des étrangers)"
-      },
-      "start": "2026-09-10T13:00:00",
-      "end": "2026-12-17T18:00:00",
-      "location": {
-        "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/bib/events/15170415_permanence-decrivain-public-6523754"
-    },
-    {
-      "uid": "8615113",
-      "title": {
-        "fr": "Visite de l'exposition Fourmis interprété en LSF"
-      },
-      "description": {
-        "fr": "Jeudi 10 décembre, 17h30 Visite interprétée en LSF Du sous-sol à la cime des arbres, les fourmis peuplent notre environnement et sont plusieurs millions de milliards d’individus sur Terre ! Mais, c’est quoi une fourmi ? Cette exposition vous présente cet insecte et ses incroyables comportements collectifs : sa fascinante organisation, l’importance de son rôle dans les écosystèmes et son pouvoir d’adaptabilité. Apparues il y a 120 millions d’années, les fourmis ont un ancêtre commun avec les guêpes. Aujourd’hui très nombreuses, elles se sont développées dans le monde entier et sont présentes sur toutes les terres émergées de la planète."
-      },
-      "start": "2026-12-10T17:30:00",
-      "end": "2026-12-10T18:30:00",
-      "location": {
-        "name": "Espace des sciences - Salles d'exposition - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/432d63d6408a4fc3abbb5cca443aa675.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/8615113_visite-de-lexposition-fourmis-interprete-en-lsf"
-    },
-    {
-      "uid": "17854259",
-      "title": {
-        "fr": "Exposition Histoire(s) - la visite découverte"
-      },
-      "description": {
-        "fr": "6 décembre 2026 - 2 mai 2027 Cette visite propose une découverte de l’exposition _Histoire(s)_ de Guillaume Herbaut à travers une sélection de photographies. Elle invite à explorer les différentes façons dont le photographe raconte le monde, témoigne des événements qui marquent notre époque et interroge notre rapport à l’Histoire et à la mémoire. Un parcours accessible à tous, privilégiant l'observation, les échanges et la découverte de la démarche du photographe, sans aborder l'ensemble des images les plus sensibles de l'exposition."
-      },
-      "start": "2026-12-06T15:00:00",
-      "end": "2027-05-02T15:45:00",
-      "location": {
-        "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/42dd4fb0667f4f8cbb7af8addbe5f623.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
-    },
-    {
-      "uid": "81998730",
-      "title": {
-        "fr": "Exposition Histoire(s) - la visite avertie"
-      },
-      "description": {
-        "fr": "29 novembre 2026 - 3 avril 2027 Cette visite propose une découverte intégrale de l’exposition _Histoire(s)_ de Guillaume Herbaut. Elle aborde l’ensemble des séries présentées. À travers les guerres, les catastrophes, la violence, les crises politiques et les récits de résistance, nous explorerons la manière dont le photographe documente les bouleversements du monde et interroge notre rapport à l’actualité, à l’Histoire et à la mémoire. ​Un parcours pour prendre le temps de regarder, comprendre les choix du photographe, échanger et débattre des réalités parfois difficiles que ses images donnent à voir."
-      },
-      "start": "2026-11-29T15:00:00",
-      "end": "2027-04-03T17:15:00",
-      "location": {
-        "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/da284a2516bb457a9982aa38ca776d1c.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
-    },
-    {
-      "uid": "43417040",
-      "title": {
-        "fr": "Bulle en tête, l’histoire de Lubin"
-      },
-      "description": {
-        "fr": "Mardi 29 décembre, 14h30, 16h30 Lubin ne veut pas grandir et passe son temps à rêver. Régulièrement, une bulle s’échappe de sa tête, l’entraînant dans des aventures et des péripéties inattendues. À travers une étrange rencontre et des contes populaires d’ici et d’ailleurs, le spectacle montre que les rêves aident à grandir et à s’éveiller. Un spectacle de Matao Rollo. ​ Entrée libre dans la limite des places disponibles."
-      },
-      "start": "2026-12-29T14:30:00",
-      "end": "2026-12-29T17:25:00",
-      "location": {
-        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/75bc07938fe146ff8c7fbde808769621.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/43417040_bulle-en-tete-lhistoire-de-lubin"
-    },
-    {
-      "uid": "43828236",
-      "title": {
-        "fr": "Pause Piano - Spéciale Conservatoire"
-      },
-      "description": {
-        "fr": "Jeudi 25 mars 2027, 12h30 Le rendez-vous des pianistes amateurs. En partenariat avec le Conservatoire de Rennes, cette scène ouverte se transforme en édition spéciale. ​Une pause musicale pleine de surprises ! En partenariat avec le Conservatoire."
-      },
-      "start": "2027-03-25T12:30:00",
-      "end": "2027-03-25T13:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/d8d354b1ef8a4a33b151b8ffef655372.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
-    },
-    {
-      "uid": "53192992",
-      "title": {
-        "fr": "Politique, où en es-tu avec la culture ?"
-      },
-      "description": {
-        "fr": "Vendredi 4 décembre, 16h00 ​À quelques mois des élections présidentielles, la question culturelle reste presque absente des programmes. Pour la remettre au centre, cette rencontre réunit des élus d’instances et de territoires divers et des politologues. Issus de courants de pensée différents, ces invité·es débattront de la place que la culture pourrait et devrait occuper dans les politiques publiques de demain. ​​ Erwan Balanant , député du Finistère du groupe Les Démocrates, Martial Froison , Professeur de l’Université Paris 8, directeur de l’équipe “Histoire, politique et socio-économie des arts, de la culture et de la création”, Sarah Legrain , députée LFI-NUPES de Paris, Sylvie Robert , Sénatrice socialiste d’Ille-et-Vilaine, Réjane Sénac , directrice de recherche CNRS à Sciences Po, rédactrice pour Politis. Modérateur : Olivier Lamm , journaliste Libération ​En partenariat avec les Trans Musicales."
-      },
-      "start": "2026-12-04T16:00:00",
-      "end": "2026-12-04T17:30:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/0a0a2bf410ca47b7ae2b825ec2351550.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/53192992_culture-ou-en-es-tu-avec-la-politique"
-    },
-    {
-      "uid": "24877342",
-      "title": {
-        "fr": "Culture, où en es-tu avec le politique ?"
-      },
-      "description": {
-        "fr": "Vendredi 4 décembre, 14h00 Le secteur culturel est-il en partie responsable du creusement des inégalités sociales en France et par là même de la situation politique du pays ? Les différentes parties de ce faux-procès s’affrontent à partir de leurs expériences et de leurs pratiques. Elles comparent les discours des institutions avec leurs actes, et avec la façon dont une partie de la population les perçoit. ​ Victorien Bornéat , Auteur de L’Exclusion culturelle. Manifeste pour une riposte populaire (Éditions du Faubourg, 2026) Linda Hayford , chorégraphe, danseuse et co-directrice FAIR-E/CCNRB, Corinne Poulain , directrice générale des Champs Libres (Rennes), Claire Sermonne , codirectrice du Nouveau Théâtre Populaire Yann Tiersen , artiste. Modération : Pierre Jacquemain , codirecteur de Politis ​En partenariat avec les Trans Musicales."
-      },
-      "start": "2026-12-04T14:00:00",
-      "end": "2026-12-04T15:30:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/0a6bda6edfeb496eba4902dab0551c45.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/24877342_culture-ou-en-es-tu-avec-le-politique"
-    },
-    {
-      "uid": "83824272",
-      "title": {
-        "fr": "Parlons ciné spécial Travelling et cinéma italien"
-      },
-      "description": {
-        "fr": "Jeudi 18 février 2027, 17h30 Venez échanger vos coups de cœur et partagez votre amour du cinéma autour de ce rendez-vous convivial et participatif ! Au programme : discussions et bandes-annonces, entre passionnés ou simplement curieux. Pour cette séance spéciale dans le cadre du festival Travelling : un thème : le cinéma italien ! ​Films récents ou cultes, séries, courts métrages, … tous les genres et les époques sont les bienvenus !"
-      },
-      "start": "2027-02-18T17:30:00",
-      "end": "2027-02-18T18:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/d6d839f4daeb4acd8915df9ba53f584e.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/83824272_parlons-cine-special-travelling-et-cinema-italien"
-    },
-    {
-      "uid": "72157573",
-      "title": {
-        "fr": "La petite visite du musée"
-      },
-      "description": {
-        "fr": "21 octobre - 31 décembre Partez à la découverte d'une Bretagne peuplée d'animaux ! Une visite adaptée aux plus jeunes pour découvrir le musée autrement. Pour les enfants accompagnés de 3 à 5 ans. ​ ​Sans réservation, dans la limite des places disponibles. Tickets à retirer à l'accueil du musée le jour même."
-      },
-      "start": "2026-10-21T10:30:00",
-      "end": "2026-12-31T11:20:00",
-      "location": {
-        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/83b07734d97d4aceba4a79a03e56eb4b.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/72157573_la-petite-visite-du-musee"
-    },
-    {
-      "uid": "65843416",
-      "title": {
-        "fr": "Championnes !"
-      },
-      "description": {
-        "fr": "Dimanche 24 janvier 2027, 16h00 A Guingamp, l’histoire de la section féminine de football commence en 1971, à l’usine Chaffoteaux de Saint-Brieuc. 50 ans plus tard, Josette, Babette et Boubouche, les pionnières du football féminin en Bretagne, rencontrent la jeune génération. Les jeunes racontent leurs réalités, les anciennes se remémorent les leurs : mêmes résistances, mêmes élans, et la sensation de devoir toujours recommencer le combat, un lien se tisse. ​ Projection suivie d'une rencontre avec la réalisatrice, Morgane Lincy Fercot, Josette André et Isabelle Le Boulch, dite Boubouche, les protagonistes du film. ​ (Morgane LIncy Fercot, 52 min, France, 2026)"
-      },
-      "start": "2027-01-24T16:00:00",
-      "end": "2027-01-24T17:45:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/07e8d24f9c354389a3938334bb6d2adb.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/65843416_championnes-2075455"
-    },
-    {
-      "uid": "56555908",
-      "title": {
-        "fr": "Une histoire de Bretagne de la Préhistoire à la Révolution"
-      },
-      "description": {
-        "fr": "18 octobre 2026 - 11 juillet 2027 A quelle époque les premières populations s'installent dans la région ? D'où viennent les menhirs ? Qui était Anne de Bretagne ? Pour le découvrir, laissez-vous embarquer dans la riche histoire de la Bretagne, de la Préhistoire à la Révolution."
-      },
-      "start": "2026-10-18T14:30:00",
-      "end": "2027-07-11T17:15:00",
-      "location": {
-        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/f3c36ca7cd0849f6b0991633d7d079f3.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
-    },
-    {
-      "uid": "25278666",
-      "title": {
-        "fr": "Les Romains d'Armorique"
-      },
-      "description": {
-        "fr": "Samedi 12 décembre, 16h30 **Qui étaient les Romains vivant en Armorique durant l’Antiquité ? Les «** vrais » Romains originaires de l’Italie et des bords de la Méditerranée étaient-ils nombreux ? ** Jean-Yves Eveillard, maître de conférences d’histoire ancienne à l’université de Bretagne-Occidentale (Brest), explore la présence romaine en Armorique et dresse ainsi un portrait inédit de la société armoricaine, révélant aussi bien les notables que les artisans, marins ou simples citoyens, dans leurs métiers et croyances. Son ouvrage Romains d’Armorique (Éditions Skol Vreizh, 2025) a obtenu le Prix du livre d’histoire de Bretagne en 2025. En partenariat avec Bretagne Culture Diversité.**"
-      },
-      "start": "2026-12-12T16:30:00",
-      "end": "2026-12-12T17:30:00",
-      "location": {
-        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/7099dc6e885041cf9696f338b513476d.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/25278666_les-romains-darmorique"
-    },
-    {
-      "uid": "5423950",
-      "title": {
-        "fr": "Les vidéos du mercredi"
-      },
-      "description": {
-        "fr": "21 octobre 2026 - 28 avril 2027, certains mercredis Une projection dédiée au jeune public (à partir de 3 ans). Des films d'animation et des courts métrages pour faire rêver les enfants. Une sélection de films réalisée par les bibliothécaires spécialistes du cinéma jeunesse vous est proposée au 6ème étage de la bibliothèque."
-      },
-      "start": "2026-10-21T10:30:00",
-      "end": "2027-04-28T11:15:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/6ad7ae2e7afc4a7fb1b2d3cbc4eb6255.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
     }
   ]
 }
