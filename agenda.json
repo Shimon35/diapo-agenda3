@@ -2,9 +2,25 @@
   "total": 20,
   "events": [
     {
+      "uid": "8458632",
+      "title": {
+        "fr": "Visite tactile de l'exposition Fourmis"
+      },
+      "description": {
+        "fr": "Jeudi 17 décembre, 17h30 À destination des personnes aveugles et malvoyantes Du sous-sol à la cime des arbres, les fourmis peuplent notre environnement et sont plusieurs millions de milliards d’individus sur Terre ! Mais, c’est quoi une fourmi ? Cette exposition vous présente cet insecte et ses incroyables comportements collectifs : sa fascinante organisation, l’importance de son rôle dans les écosystèmes et son pouvoir d’adaptabilité. Apparues il y a 120 millions d’années, les fourmis ont un ancêtre commun avec les guêpes. Aujourd’hui très nombreuses, elles se sont développées dans le monde entier et sont présentes sur toutes les terres émergées de la planète. Frédérique, médiatrice scientifique de l’Espace des Sciences, vous propose une visite tactile de l’exposition. ​Sur réservation."
+      },
+      "start": "2026-12-17T17:30:00",
+      "end": "2026-12-17T18:30:00",
+      "location": {
+        "name": "Espace des sciences - Salles d'exposition - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/8458632_visite-tactile-de-lexposition-fourmis"
+    },
+    {
       "uid": "8615113",
       "title": {
-        "fr": "Visite de l'exposition Fourmis interprété en LSF"
+        "fr": "Visite de l'exposition Fourmis interprétée en LSF"
       },
       "description": {
         "fr": "Jeudi 10 décembre, 17h30 Visite interprétée en LSF Du sous-sol à la cime des arbres, les fourmis peuplent notre environnement et sont plusieurs millions de milliards d’individus sur Terre ! Mais, c’est quoi une fourmi ? Cette exposition vous présente cet insecte et ses incroyables comportements collectifs : sa fascinante organisation, l’importance de son rôle dans les écosystèmes et son pouvoir d’adaptabilité. Apparues il y a 120 millions d’années, les fourmis ont un ancêtre commun avec les guêpes. Aujourd’hui très nombreuses, elles se sont développées dans le monde entier et sont présentes sur toutes les terres émergées de la planète."
@@ -14,7 +30,7 @@
       "location": {
         "name": "Espace des sciences - Salles d'exposition - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/87cd9a71e97948bd8331749885da1c10.base.image.jpg",
+      "image": "https://img.openagenda.com/main/6a25a50291b742f8810f8b8fd97526cd.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/8615113_visite-de-lexposition-fourmis-interprete-en-lsf"
     },
     {
@@ -46,7 +62,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/1dbcd852c5e34aa2bfef555807cfc216.base.image.jpg",
+      "image": "https://img.openagenda.com/main/36efd9d90e904fd08bff250d574ee784.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
     },
     {
@@ -62,7 +78,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/ca988c6ba6c14960b371228159cacd47.base.image.jpg",
+      "image": "https://img.openagenda.com/main/fbca46efe8bb412096517f125b18f4bd.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
     },
     {
@@ -78,7 +94,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/ff803a8a8b134dc4aa4ae8c8cc236723.base.image.jpg",
+      "image": "https://img.openagenda.com/main/2c792ebe679147678ca3efc361fa3191.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/43417040_bulle-en-tete-lhistoire-de-lubin"
     },
     {
@@ -94,7 +110,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/2559037551564447a0c6ee218c93d4bf.base.image.jpg",
+      "image": "https://img.openagenda.com/main/81a8d74b68454c91bb94a7f2f98ce2d3.base.image.jpg",
       "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
     },
     {
@@ -126,7 +142,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/6b972857981b46aba79b3a013c2c76bf.base.image.jpg",
+      "image": "https://img.openagenda.com/main/36819bdd4a004288b672db6e427baf47.base.image.jpg",
       "link": "https://openagenda.com/bib/events/83824272_parlons-cine-special-travelling-et-cinema-italien"
     },
     {
@@ -142,7 +158,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/c8ea0e4cbbd54ba093275fee1b5eac4d.base.image.jpg",
+      "image": "https://img.openagenda.com/main/ab7c9bc94bfb45adb2f8c01179645a82.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/72157573_la-petite-visite-du-musee"
     },
     {
@@ -158,7 +174,7 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/6e5ab53999984131b6860a76e094af94.base.image.jpg",
+      "image": "https://img.openagenda.com/main/1c74ff8af4b34ea9812380d7f3903cdf.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/65843416_championnes-2075455"
     },
     {
@@ -174,7 +190,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/b9f85dd83ff149ec858921c575d63602.base.image.jpg",
+      "image": "https://img.openagenda.com/main/5166aa3325e54b18b49e5d847c2ebbc5.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
     },
     {
@@ -206,7 +222,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/8d0a98be2e73437cb615433538a8549d.base.image.jpg",
+      "image": "https://img.openagenda.com/main/7894cb2c286b4bfba1d6b5458cee43aa.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/25278666_les-romains-darmorique"
     },
     {
@@ -254,7 +270,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/7462b089743f47d0a0f93762051c63b3.base.image.jpg",
+      "image": "https://img.openagenda.com/main/f7eb1e148d294f7486658cfa5103a87e.base.image.jpg",
       "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
     },
     {
@@ -270,7 +286,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/4547d9435e914bb09642f0c1210f7ade.base.image.jpg",
+      "image": "https://img.openagenda.com/main/a14ee7844fa54085a1336d83065c024e.base.image.jpg",
       "link": "https://openagenda.com/bib/events/46561996_les-videos-du-mercredi-7477525"
     },
     {
@@ -302,24 +318,8 @@
       "location": {
         "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/b06a8bb79a1f4857b8335ba3f8ddf0d8.base.image.jpg",
+      "image": "https://img.openagenda.com/main/34748d0f989847b7b982085abc04284f.base.image.jpg",
       "link": "https://openagenda.com/bib/events/79717146_les-ptits-rdv-du-matin-8071685"
-    },
-    {
-      "uid": "9650816",
-      "title": {
-        "fr": "Conférence-concert avec Arsenal Mikebe ft. HHY"
-      },
-      "description": {
-        "fr": "Samedi 5 décembre, 15h00 Passeurs de sons : l'Afrique, l'Europe et les évolutions d'une transmission musicale. Qui fera découvrir les musiques africaines demain ? D’abord présentée par des récits de voyageurs, dans des expositions coloniales à l’approche « world music », longtemps filtrée par des intermédiaires occidentaux, la musique africaine investit de nouveaux canaux pour se faire entendre dans le monde. ​ Le trio ougandais Arsenal Mikebe transforme les rythmes traditionnels en une musique brute et hypnotique, s’appuyant sur un système de percussions en acier unique au monde. ​ ​Conférence de Laure Togola, responsable des musiques actuelles et du jazz à la Philharmonie de Paris, suivie du concert d’Arsenal Mikebe. ​ ​En partenariat avec les Trans Musicales"
-      },
-      "start": "2026-12-05T15:00:00",
-      "end": "2026-12-05T17:30:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/6edb8343491e47678cfd897756173d44.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/9650816_passeurs-de-sons-lafrique-leurope-et-les-evolutions-dune-transmission-musicale"
     }
   ]
 }
