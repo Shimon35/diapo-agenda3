@@ -194,22 +194,6 @@
       "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
     },
     {
-      "uid": "4146535",
-      "title": {
-        "fr": "Lecture de ouf signées"
-      },
-      "description": {
-        "fr": "17 octobre - 5 décembre, certains samedis Lectures bilingues d'albums jeunesse en LSF et en français. L'association l'Avide (Arts visuels et découvertes) et la bibliothèque des Champs libres vous proposent une lecture bilingue d'albums jeunesse en LSF et en français. Venez découvrir ces histoires signées et lues en duo. À partir de 4 ans."
-      },
-      "start": "2026-10-17T15:00:00",
-      "end": "2026-12-05T15:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/bib/events/4146535_lecture-de-ouf-signees"
-    },
-    {
       "uid": "25278666",
       "title": {
         "fr": "Les Romains d'Armorique"
@@ -320,6 +304,22 @@
       },
       "image": "https://img.openagenda.com/main/34748d0f989847b7b982085abc04284f.base.image.jpg",
       "link": "https://openagenda.com/bib/events/79717146_les-ptits-rdv-du-matin-8071685"
+    },
+    {
+      "uid": "87440664",
+      "title": {
+        "fr": "Lectures de Ouf - chez les enfants"
+      },
+      "description": {
+        "fr": "29 août 2026 - 30 juin 2027 Tous les mercredis, samedis et dimanches, Les bibliothécaires déplient le \"fauteuil de Ouf\" pour raconter des histoires aux enfants à partir de 3-4 ans ! Venez écouter la sélection des bibliothécaires; au programme : nouveautés, coups de cœurs et classiques de la littérature jeunesse."
+      },
+      "start": "2026-08-29T17:00:00",
+      "end": "2027-06-30T17:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/9055cb323c4941a2ad6bd4be36f162f2.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/87440664_lectures-de-ouf-chez-les-enfants-6979163"
     }
   ]
 }
