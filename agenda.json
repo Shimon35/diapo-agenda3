@@ -18,22 +18,6 @@
       "link": "https://openagenda.com/dcl/events/8458632_visite-tactile-de-lexposition-fourmis"
     },
     {
-      "uid": "8615113",
-      "title": {
-        "fr": "Visite de l'exposition Fourmis interprétée en LSF"
-      },
-      "description": {
-        "fr": "Jeudi 10 décembre, 17h30 Visite interprétée en LSF Du sous-sol à la cime des arbres, les fourmis peuplent notre environnement et sont plusieurs millions de milliards d’individus sur Terre ! Mais, c’est quoi une fourmi ? Cette exposition vous présente cet insecte et ses incroyables comportements collectifs : sa fascinante organisation, l’importance de son rôle dans les écosystèmes et son pouvoir d’adaptabilité. Apparues il y a 120 millions d’années, les fourmis ont un ancêtre commun avec les guêpes. Aujourd’hui très nombreuses, elles se sont développées dans le monde entier et sont présentes sur toutes les terres émergées de la planète."
-      },
-      "start": "2026-12-10T17:30:00",
-      "end": "2026-12-10T18:30:00",
-      "location": {
-        "name": "Espace des sciences - Salles d'exposition - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/77d4c2e8535643638de36c0cb40345a1.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/8615113_visite-de-lexposition-fourmis-interprete-en-lsf"
-    },
-    {
       "uid": "54168252",
       "title": {
         "fr": "De Condate à Rennes"
@@ -62,7 +46,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/c97da38f7ccd4fe0b3e60f859b964716.base.image.jpg",
+      "image": "https://img.openagenda.com/main/9f150f99ee1f4d70af6423e9666733b6.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
     },
     {
@@ -78,7 +62,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/ff05d57a33114e4bb88a3a22c935544f.base.image.jpg",
+      "image": "https://img.openagenda.com/main/301c48d0f086450b8890a16c744ad79f.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
     },
     {
@@ -94,7 +78,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/b6ef2e0e6da7436e90e8a264219847e1.base.image.jpg",
+      "image": "https://img.openagenda.com/main/aa29d18a75ef4cbfa96c1e2931ab444d.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/43417040_bulle-en-tete-lhistoire-de-lubin"
     },
     {
@@ -110,7 +94,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/42df7f8099574642a15ff29c905b3324.base.image.jpg",
+      "image": "https://img.openagenda.com/main/fabbeabcd8684ecbbd85e696b6b1af94.base.image.jpg",
       "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
     },
     {
@@ -142,7 +126,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/4467c048951c43818436d1b4442f281f.base.image.jpg",
+      "image": "https://img.openagenda.com/main/6fccf835c7f7425198eabefb4a1b0af1.base.image.jpg",
       "link": "https://openagenda.com/bib/events/83824272_parlons-cine-special-travelling-et-cinema-italien"
     },
     {
@@ -158,7 +142,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/b0ffd7ccd9aa45178d4ebb56b5dbc84a.base.image.jpg",
+      "image": "https://img.openagenda.com/main/3efd746a9bbc4784a30bae407fa1fe42.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/72157573_la-petite-visite-du-musee"
     },
     {
@@ -174,7 +158,7 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/91c2469b38224442b2ec0a95ed26f8a8.base.image.jpg",
+      "image": "https://img.openagenda.com/main/8e35e55d32ef43b8b1f9027142ec13ab.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/65843416_championnes-2075455"
     },
     {
@@ -190,7 +174,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/a121d27b4cc54b76aa5927f44f506590.base.image.jpg",
+      "image": "https://img.openagenda.com/main/5f403ace06304581acfb5ffd2ceb2b20.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
     },
     {
@@ -206,7 +190,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/b38db9cb74ac497db207502b241a0ed6.base.image.jpg",
+      "image": "https://img.openagenda.com/main/fa1ac218e0f64f1586a3509e2d278bc5.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/25278666_les-romains-darmorique"
     },
     {
@@ -254,7 +238,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/369bcada1a6848bbb2595fd0a4729836.base.image.jpg",
+      "image": "https://img.openagenda.com/main/56caa7d7fe0a451396ea9893a0de98db.base.image.jpg",
       "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
     },
     {
@@ -270,7 +254,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/d8d5c49e35844a76af3ea12f1a339e27.base.image.jpg",
+      "image": "https://img.openagenda.com/main/f57539816c6448888b21966d4401cfaa.base.image.jpg",
       "link": "https://openagenda.com/bib/events/46561996_les-videos-du-mercredi-7477525"
     },
     {
@@ -302,7 +286,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/2ae603d1b12e44898b7f354afe958a41.base.image.jpg",
+      "image": "https://img.openagenda.com/main/073ea3301f4f4a4bbdbf7ddd4c177101.base.image.jpg",
       "link": "https://openagenda.com/bib/events/79717146_les-ptits-rdv-du-matin-8071685"
     },
     {
@@ -318,8 +302,24 @@
       "location": {
         "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/6916db3610d343eaafac6b4fdf7ebeb0.base.image.jpg",
+      "image": "https://img.openagenda.com/main/8d8fbffa6ca14cf78c8729a5a638e1ef.base.image.jpg",
       "link": "https://openagenda.com/bib/events/87440664_lectures-de-ouf-chez-les-enfants-6979163"
+    },
+    {
+      "uid": "62357370",
+      "title": {
+        "fr": "Lumière, l'aventure continue"
+      },
+      "description": {
+        "fr": "Dimanche 28 mars 2027, 16h00 Il y a 130 ans, les frères Lumière inventaient le cinéma. Tout était déjà là, les plans, les travellings, le drame, la comédie, le jeu des acteurs… Grâce à la restauration de plus de 120 pellicules inédites des frères Lumière, le film nous offre le spectacle intact du monde au début du siècle et un voyage stimulant aux origines d'un cinéma qui ne connait pas de fin. ​ ​(Thierry Frémaux, 1h44, 2025, Sorties d'usine Productions et Institut Lumière)."
+      },
+      "start": "2027-03-28T16:00:00",
+      "end": "2027-03-28T18:20:00",
+      "location": {
+        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/5a7b4efde6c747eea0849b8a5d12f486.base.image.jpg",
+      "link": "https://openagenda.com/mdb/events/62357370_lumiere-laventure-continue-3511172"
     }
   ]
 }
