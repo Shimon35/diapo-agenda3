@@ -46,7 +46,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/9f150f99ee1f4d70af6423e9666733b6.base.image.jpg",
+      "image": "https://img.openagenda.com/main/b1d7e54d20404385a9e263780f3f045a.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
     },
     {
@@ -62,7 +62,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/301c48d0f086450b8890a16c744ad79f.base.image.jpg",
+      "image": "https://img.openagenda.com/main/819b0c7c6a044a15acb4199ab1289219.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
     },
     {
@@ -78,7 +78,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/aa29d18a75ef4cbfa96c1e2931ab444d.base.image.jpg",
+      "image": "https://img.openagenda.com/main/950a34d56a454e0a958def6db2a25fa2.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/43417040_bulle-en-tete-lhistoire-de-lubin"
     },
     {
@@ -94,7 +94,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/fabbeabcd8684ecbbd85e696b6b1af94.base.image.jpg",
+      "image": "https://img.openagenda.com/main/060364a0549840578fe5d03aa5f3ad4b.base.image.jpg",
       "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
     },
     {
@@ -126,7 +126,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/6fccf835c7f7425198eabefb4a1b0af1.base.image.jpg",
+      "image": "https://img.openagenda.com/main/4c944c7ee0da4c37b64f48ab609d5622.base.image.jpg",
       "link": "https://openagenda.com/bib/events/83824272_parlons-cine-special-travelling-et-cinema-italien"
     },
     {
@@ -142,7 +142,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/3efd746a9bbc4784a30bae407fa1fe42.base.image.jpg",
+      "image": "https://img.openagenda.com/main/e72d222ed2714e65b2e5cb1325437259.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/72157573_la-petite-visite-du-musee"
     },
     {
@@ -158,7 +158,7 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/8e35e55d32ef43b8b1f9027142ec13ab.base.image.jpg",
+      "image": "https://img.openagenda.com/main/731f1994d5034fa790965cf0910a544e.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/65843416_championnes-2075455"
     },
     {
@@ -174,7 +174,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/5f403ace06304581acfb5ffd2ceb2b20.base.image.jpg",
+      "image": "https://img.openagenda.com/main/56b6a1badbc74315940060daa1183e48.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
     },
     {
@@ -190,24 +190,8 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/fa1ac218e0f64f1586a3509e2d278bc5.base.image.jpg",
+      "image": "https://img.openagenda.com/main/5107deb55b1243198d72f8304fb0ad17.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/25278666_les-romains-darmorique"
-    },
-    {
-      "uid": "23945051",
-      "title": {
-        "fr": "Projection en audio-description"
-      },
-      "description": {
-        "fr": "25 septembre - 11 décembre, certains vendredis Projection de films Un vendredi par mois, profitez d'une séance de cinéma en audio-description, accessible aux aveugles et malvoyants. Au programme : une sélection de films français récents. Pour connaître la programmation, adressez-vous à l'accueil."
-      },
-      "start": "2026-09-25T15:00:00",
-      "end": "2026-12-11T17:00:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/23945051_projection-en-audio-description"
     },
     {
       "uid": "37028623",
@@ -238,7 +222,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/56caa7d7fe0a451396ea9893a0de98db.base.image.jpg",
+      "image": "https://img.openagenda.com/main/13b9bd0fd97f49c5875a4dd6749daeb1.base.image.jpg",
       "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
     },
     {
@@ -254,7 +238,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/f57539816c6448888b21966d4401cfaa.base.image.jpg",
+      "image": "https://img.openagenda.com/main/449e03d8a8614ed4b9d5699833f158df.base.image.jpg",
       "link": "https://openagenda.com/bib/events/46561996_les-videos-du-mercredi-7477525"
     },
     {
@@ -286,7 +270,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/073ea3301f4f4a4bbdbf7ddd4c177101.base.image.jpg",
+      "image": "https://img.openagenda.com/main/07b1c303e19a42de8a8383832b33bedb.base.image.jpg",
       "link": "https://openagenda.com/bib/events/79717146_les-ptits-rdv-du-matin-8071685"
     },
     {
@@ -302,7 +286,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/8d8fbffa6ca14cf78c8729a5a638e1ef.base.image.jpg",
+      "image": "https://img.openagenda.com/main/9acdaabefba44a9ba978a15540c87272.base.image.jpg",
       "link": "https://openagenda.com/bib/events/87440664_lectures-de-ouf-chez-les-enfants-6979163"
     },
     {
@@ -318,8 +302,24 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/5a7b4efde6c747eea0849b8a5d12f486.base.image.jpg",
+      "image": "https://img.openagenda.com/main/1bab3942a9dd41fbad449b957638c301.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/62357370_lumiere-laventure-continue-3511172"
+    },
+    {
+      "uid": "14466711",
+      "title": {
+        "fr": "Violence dans les champs"
+      },
+      "description": {
+        "fr": "Dimanche 10 janvier 2027, 16h00 Pendant 7 ans, Nicolas Legendre, fils de paysans et journaliste, a mené une enquête sur le modèle agricole breton. Avec Magali Serre, ils réunissent dans ce film, les témoignages d’agriculteurs, d’éleveurs, de décideurs du monde agricole, qui dénoncent un système économique violent à l’égard des paysans, de l’environnement et même des institutions. Ce modèle agricole à un nom : le système productiviste. ​ ​Un doc du dimanche suivi d'une rencontre avec Nicolas Legendre . En partenariat avec l’Écomusée de la Bintinais. ​ (Magali Serre et Nicolas Legendre, 2026, 1h10, Vivement lundi!).​ ​ ​(L'enquête de Nicolas Legendre a été publiée en avril 2023 dans le journal Le Monde avant de devenir un livre qui a reçu le prix Albert-Londres.)"
+      },
+      "start": "2027-01-10T16:00:00",
+      "end": "2027-01-10T18:00:00",
+      "location": {
+        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/663f4076f9f94070bcb40cd41c14c79b.base.image.jpg",
+      "link": "https://openagenda.com/mdb/events/14466711_violence-dans-les-champs"
     }
   ]
 }
