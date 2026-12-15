@@ -46,7 +46,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/63df5a249f364af9b7828be4af57621a.base.image.jpg",
+      "image": "https://img.openagenda.com/main/13b636dcc44c4f2ba5bbdf3b26c33f92.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
     },
     {
@@ -62,7 +62,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/5b90c491e1d74114816a735dad6c734d.base.image.jpg",
+      "image": "https://img.openagenda.com/main/5781cd51d71e4a558ff694fc7cd17c2a.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
     },
     {
@@ -78,8 +78,24 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/40177e760e1c4a36b8c8252c0213c32d.base.image.jpg",
+      "image": "https://img.openagenda.com/main/fff490b3a1454cd48197224917f7da1c.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/43417040_bulle-en-tete-lhistoire-de-lubin"
+    },
+    {
+      "uid": "44201464",
+      "title": {
+        "fr": "Atelier Caviardage"
+      },
+      "description": {
+        "fr": "5 - 7 février 2027 Le caviardage est une pratique qui consiste à noircir des parties d’un texte pour en faire apparaître un nouveau. Quelques mots qui disparaissent et c’est tout le sens qui change ! À partir de consignes collectives ou de votre inspiration personnelle, à vous donc de caviarder et de partager vos créations littéraires. Vous pourrez repartir avec vos textes ou encore les ajouter à l’installation qui s’enrichira de vos productions tout au long du week-end !"
+      },
+      "start": "2027-02-05T14:30:00",
+      "end": "2027-02-07T17:30:00",
+      "location": {
+        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/44201464_atelier-caviardage-2221712"
     },
     {
       "uid": "43828236",
@@ -94,8 +110,56 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/e6efb3eac0174d0387943d97d9ffa99c.base.image.jpg",
+      "image": "https://img.openagenda.com/main/7dc0606be33c47419130f8400dd8e780.base.image.jpg",
       "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
+    },
+    {
+      "uid": "60759747",
+      "title": {
+        "fr": "Promenade littéraire avec Falmarès"
+      },
+      "description": {
+        "fr": "Vendredi 5 février 2027, 17h30 Durant 30 minutes, Falmarès emmène un petit groupe de visiteurs dans les rayons de la bibliothèque, et confie ses coups de cœur. Sur inscription le jour même, dans le hall à l'accueil Jardins d'hiver."
+      },
+      "start": "2027-02-05T17:30:00",
+      "end": "2027-02-05T18:00:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/60759747_promenade-litteraire-avec-falmares"
+    },
+    {
+      "uid": "22892167",
+      "title": {
+        "fr": "Promenade littéraire avec Phoebe Hadjimarkos-Clarke"
+      },
+      "description": {
+        "fr": "Vendredi 5 février 2027, 15h45 Durant 30 minutes, Phoebe Hadjimarkos-Clarke emmène un petit groupe de visiteurs dans les rayons de la bibliothèque, et confie ses coups de cœur. Sur inscription le jour même, dans le hall à l'accueil Jardins d'hiver."
+      },
+      "start": "2027-02-05T15:45:00",
+      "end": "2027-02-05T16:15:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/22892167_promenade-litteraire-avec-phoebe-hadjimarkos-clarke"
+    },
+    {
+      "uid": "70906567",
+      "title": {
+        "fr": "Promenade littéraire avec Gaspard Koenig"
+      },
+      "description": {
+        "fr": "Vendredi 5 février 2027, 14h15 Durant 30 minutes, Gaspard Koenig emmène un petit groupe de visiteurs dans les rayons de la bibliothèque, et confie ses coups de cœur. Sur inscription le jour même, dans le hall à l'accueil Jardins d'hiver."
+      },
+      "start": "2027-02-05T14:15:00",
+      "end": "2027-02-05T14:45:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/70906567_promenade-litteraire-avec-gaspard-koenig"
     },
     {
       "uid": "9683303",
@@ -126,7 +190,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/081593d652bb4511bc2ae4dd39ac3b18.base.image.jpg",
+      "image": "https://img.openagenda.com/main/7ed70ba5fda849c8b75e9b6a0cdf8a19.base.image.jpg",
       "link": "https://openagenda.com/bib/events/83824272_parlons-cine-special-travelling-et-cinema-italien"
     },
     {
@@ -142,7 +206,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/40d2da3fdc8d409caebe7caadafb5da6.base.image.jpg",
+      "image": "https://img.openagenda.com/main/4c5470f39ae949dd8e9280d3bbbe0b31.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/72157573_la-petite-visite-du-musee"
     },
     {
@@ -158,7 +222,7 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/ef3715cea8da4da6bb991710cc91695d.base.image.jpg",
+      "image": "https://img.openagenda.com/main/1796f6cb37514a28bc11a329c0dd2fbb.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/65843416_championnes-2075455"
     },
     {
@@ -174,7 +238,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/162efe02b0274375a3c0932b8dc56dc3.base.image.jpg",
+      "image": "https://img.openagenda.com/main/6e5f25a8d1eb4a4d8a9fd31df519f11f.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
     },
     {
@@ -190,7 +254,7 @@
       "location": {
         "name": "Café des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/81a9a10f2b02425b8f4d790860a97f32.base.image.jpg",
+      "image": "https://img.openagenda.com/main/ba2869c41f3f42c384da6838beda6746.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/37028623_pick-me-choose-me-love-me"
     },
     {
@@ -206,7 +270,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/744e2f0ae64444a3a1f9f524edabcada.base.image.jpg",
+      "image": "https://img.openagenda.com/main/4023691b064e42ce93baf7e2843e7136.base.image.jpg",
       "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
     },
     {
@@ -222,7 +286,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/4bfecfea98f84c36a10e661b9f9c185d.base.image.jpg",
+      "image": "https://img.openagenda.com/main/a95e4765f3fc4bef92b82e793e1cd2d9.base.image.jpg",
       "link": "https://openagenda.com/bib/events/46561996_les-videos-du-mercredi-7477525"
     },
     {
@@ -254,72 +318,8 @@
       "location": {
         "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/f932ea153c8541b4ada8e1fe22edd22e.base.image.jpg",
+      "image": "https://img.openagenda.com/main/516deb39bc344f05b22881da2a8bc293.base.image.jpg",
       "link": "https://openagenda.com/bib/events/79717146_les-ptits-rdv-du-matin-8071685"
-    },
-    {
-      "uid": "49335609",
-      "title": {
-        "fr": "L'info de vive voix"
-      },
-      "description": {
-        "fr": "Jeudi 21 janvier 2027, 17h30 Submergé par le flux de l’actualité? Les Trois Ours [le média qui fait monter l'information sur scène] se plonge dans les journaux et magazines des Champs libres pour en extraire une revue de p Des reportages, analyses, interviews racontés par la journaliste Julie Lallouët, et suivis d'une discussion pour échanger sur la fabrique de l'info et découvrir de nouveaux médias."
-      },
-      "start": "2027-01-21T17:30:00",
-      "end": "2027-01-21T18:30:00",
-      "location": {
-        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/1c8f943b5009402cbbd1134f929150e0.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/49335609_linfo-de-vive-voix-3851371"
-    },
-    {
-      "uid": "87440664",
-      "title": {
-        "fr": "Lectures de Ouf - chez les enfants"
-      },
-      "description": {
-        "fr": "29 août 2026 - 30 juin 2027 Tous les mercredis, samedis et dimanches, Les bibliothécaires déplient le \"fauteuil de Ouf\" pour raconter des histoires aux enfants à partir de 3-4 ans ! Venez écouter la sélection des bibliothécaires; au programme : nouveautés, coups de cœurs et classiques de la littérature jeunesse."
-      },
-      "start": "2026-08-29T17:00:00",
-      "end": "2027-06-30T17:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/bd0fd850b5e34f21a04184865024b5a5.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/87440664_lectures-de-ouf-chez-les-enfants-6979163"
-    },
-    {
-      "uid": "35070837",
-      "title": {
-        "fr": "L'info de vive voix : comment les médias traitent l'affaire Sarkozy-Kadhafi ?"
-      },
-      "description": {
-        "fr": "Jeudi 17 décembre, 17h30 Conçu et animé par Les 3 Ours, L'info de vive voix est un rendez-vous mensuel pour échanger autour d'un sujet d'actualité et la manière dont il est traité dans les médias. Les 3 Ours [le média qui fait monter l'information sur scène] se plonge dans les journaux et magazines des Champs libres pour en extraire une revue de presse sur un sujet d'actualité. Des reportages, analyses, interviews racontés par la journaliste Julie Lallouët-Geffroy, et suivis d'une discussion pour échanger sur la fabrique de l'info et découvrir de nouveaux médias. Ce RDV portera sur j’affaire Sarkozy-Kadhafi : comment les médias traitent cette affaire politico-financière complexe et de longue haleine ?"
-      },
-      "start": "2026-12-17T17:30:00",
-      "end": "2026-12-17T18:30:00",
-      "location": {
-        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/6ca346db8428496ba30654e410b3b8a2.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/35070837_linfo-de-vive-voix-comment-les-medias-traitent-laffaire-sarkozy-kadhafi"
-    },
-    {
-      "uid": "62357370",
-      "title": {
-        "fr": "Lumière, l'aventure continue"
-      },
-      "description": {
-        "fr": "Dimanche 28 mars 2027, 16h00 Il y a 130 ans, les frères Lumière inventaient le cinéma. Tout était déjà là, les plans, les travellings, le drame, la comédie, le jeu des acteurs… Grâce à la restauration de plus de 120 pellicules inédites des frères Lumière, le film nous offre le spectacle intact du monde au début du siècle et un voyage stimulant aux origines d'un cinéma qui ne connait pas de fin. ​ ​(Thierry Frémaux, 1h44, 2025, Sorties d'usine Productions et Institut Lumière)."
-      },
-      "start": "2027-03-28T16:00:00",
-      "end": "2027-03-28T18:20:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/dbe0cf5e61ae43c9a7b75518df74561f.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/62357370_lumiere-laventure-continue-3511172"
     }
   ]
 }
