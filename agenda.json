@@ -2,6 +2,22 @@
   "total": 20,
   "events": [
     {
+      "uid": "95983858",
+      "title": {
+        "fr": "JDH27 - Promenade littéraire avec Luce Perez-Tejedor"
+      },
+      "description": {
+        "fr": "Dimanche 7 février 2027, 14h15 Luce Perez-Tejedor emmène un petit groupe de visiteurs dans les rayons de la bibliothèque et confie ses coups de coeur. ​ ​Sur inscription le jour même, à l’accueil du festival dans le hall"
+      },
+      "start": "2027-02-07T14:15:00",
+      "end": "2027-02-07T14:45:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/95983858_jdh27-promenade-litteraire-avec-luce-perez-tejedor"
+    },
+    {
       "uid": "8458632",
       "title": {
         "fr": "Visite tactile de l'exposition Fourmis"
@@ -46,7 +62,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/13b636dcc44c4f2ba5bbdf3b26c33f92.base.image.jpg",
+      "image": "https://img.openagenda.com/main/756c1a05018a4dd8ae34e4891ad15978.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
     },
     {
@@ -62,7 +78,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/5781cd51d71e4a558ff694fc7cd17c2a.base.image.jpg",
+      "image": "https://img.openagenda.com/main/3b43cc2123b14be38a042a01f68d5423.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
     },
     {
@@ -78,7 +94,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/fff490b3a1454cd48197224917f7da1c.base.image.jpg",
+      "image": "https://img.openagenda.com/main/5a30a99555994ee080a39121c043637a.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/43417040_bulle-en-tete-lhistoire-de-lubin"
     },
     {
@@ -110,7 +126,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/7dc0606be33c47419130f8400dd8e780.base.image.jpg",
+      "image": "https://img.openagenda.com/main/dca68273f34b4a358fe9555e9b1a1cea.base.image.jpg",
       "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
     },
     {
@@ -144,6 +160,22 @@
       },
       "image": null,
       "link": "https://openagenda.com/dcl/events/22892167_promenade-litteraire-avec-phoebe-hadjimarkos-clarke"
+    },
+    {
+      "uid": "47051004",
+      "title": {
+        "fr": "Au bout du fil, lectures impromptues"
+      },
+      "description": {
+        "fr": "6 et 7 février 2027 Laissez-vous surprendre par ce qui vous attend au bout du fil. L’avez-vous remarqué ? Un équipage insolite déambule et vous propose d’embarquer pour une courte lecture à partir d’un mot mystère !"
+      },
+      "start": "2027-02-06T14:00:00",
+      "end": "2027-02-07T19:00:00",
+      "location": {
+        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/47051004_au-bout-du-fil-lectures-impromptues-8422456"
     },
     {
       "uid": "70906567",
@@ -190,7 +222,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/7ed70ba5fda849c8b75e9b6a0cdf8a19.base.image.jpg",
+      "image": "https://img.openagenda.com/main/584b3450325b4533a0217f10dcf4e45d.base.image.jpg",
       "link": "https://openagenda.com/bib/events/83824272_parlons-cine-special-travelling-et-cinema-italien"
     },
     {
@@ -206,7 +238,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/4c5470f39ae949dd8e9280d3bbbe0b31.base.image.jpg",
+      "image": "https://img.openagenda.com/main/fa0c9c4623c642e79b4ddcd0f653eb02.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/72157573_la-petite-visite-du-musee"
     },
     {
@@ -222,7 +254,7 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/1796f6cb37514a28bc11a329c0dd2fbb.base.image.jpg",
+      "image": "https://img.openagenda.com/main/fc8f526def2045079446ac16f1b16630.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/65843416_championnes-2075455"
     },
     {
@@ -238,7 +270,7 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/6e5f25a8d1eb4a4d8a9fd31df519f11f.base.image.jpg",
+      "image": "https://img.openagenda.com/main/d3feb13dc4a04a069824bdf17a615825.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
     },
     {
@@ -254,7 +286,7 @@
       "location": {
         "name": "Café des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/ba2869c41f3f42c384da6838beda6746.base.image.jpg",
+      "image": "https://img.openagenda.com/main/83ff6c4d26cb4b26b613700d66186be1.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/37028623_pick-me-choose-me-love-me"
     },
     {
@@ -270,7 +302,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/4023691b064e42ce93baf7e2843e7136.base.image.jpg",
+      "image": "https://img.openagenda.com/main/7d4ea70174044226a09f505b3275e9ba.base.image.jpg",
       "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
     },
     {
@@ -286,40 +318,8 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/a95e4765f3fc4bef92b82e793e1cd2d9.base.image.jpg",
+      "image": "https://img.openagenda.com/main/9be45f658762409f90df11688e3368b6.base.image.jpg",
       "link": "https://openagenda.com/bib/events/46561996_les-videos-du-mercredi-7477525"
-    },
-    {
-      "uid": "30448176",
-      "title": {
-        "fr": "Les tout P'tits RDV du matin"
-      },
-      "description": {
-        "fr": "23 octobre 2026 - 30 avril 2027, certains vendredis Le Tout p'tit rdv du matin, c'est le rendez-vous des 0-3 ans : lectures, comptines et chansons pour les tout-petits. Sur inscription à l'espace Chez les enfants ou par téléphone au 02 23 40 66 97 sur les heures d'ouverture de la bibliothèque."
-      },
-      "start": "2026-10-23T10:15:00",
-      "end": "2027-04-30T11:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/bib/events/30448176_les-tout-ptits-rdv-du-matin-6046350"
-    },
-    {
-      "uid": "79717146",
-      "title": {
-        "fr": "Les P'tits RDV du matin"
-      },
-      "description": {
-        "fr": "20 octobre 2026 - 29 avril 2027 Un rendez-vous où découvertes graphiques et ludiques sont proposées par les bibliothécaires. Pour les enfants à partir de 6 ans accompagnés d'un adulte. Sous réserve des places disponibles."
-      },
-      "start": "2026-10-20T10:30:00",
-      "end": "2027-04-29T12:00:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres- Chez les enfants - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/516deb39bc344f05b22881da2a8bc293.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/79717146_les-ptits-rdv-du-matin-8071685"
     }
   ]
 }
