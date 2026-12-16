@@ -2,6 +2,22 @@
   "total": 20,
   "events": [
     {
+      "uid": "11747955",
+      "title": {
+        "fr": "Pochettes [Vinyles] Surprises rencontre Parlons Ciné"
+      },
+      "description": {
+        "fr": "Jeudi 1 avril 2027, 17h30 Venez échanger vos coups de cœur et partagez votre amour du cinéma ET de la musique lors de ce rendez-vous commun ! Au programme : discussions, écoutes et bandes-annonces, entre passionnés ou simplement curieux. Pour cette séance spéciale, venez avec des musiques de film, comédies musicales, ou toute autre idée qui lie la musique et le cinéma !"
+      },
+      "start": "2027-04-01T17:30:00",
+      "end": "2027-04-01T18:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/87ed9a9b727340baab359bd6c3d0f37a.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/11747955_pochettes-vinyles-surprises-rencontre-parlons-cine-5374907"
+    },
+    {
       "uid": "95983858",
       "title": {
         "fr": "JDH27 - Promenade littéraire avec Luce Perez-Tejedor"
@@ -62,7 +78,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/756c1a05018a4dd8ae34e4891ad15978.base.image.jpg",
+      "image": "https://img.openagenda.com/main/df0f06c7b667417c8d3dfae017bc222c.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
     },
     {
@@ -78,7 +94,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/3b43cc2123b14be38a042a01f68d5423.base.image.jpg",
+      "image": "https://img.openagenda.com/main/0b8c1c4530484afd94ce6198fe3532bd.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
     },
     {
@@ -94,8 +110,40 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/5a30a99555994ee080a39121c043637a.base.image.jpg",
+      "image": "https://img.openagenda.com/main/b0b02a4cb101462abc3f19143677c322.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/43417040_bulle-en-tete-lhistoire-de-lubin"
+    },
+    {
+      "uid": "70320848",
+      "title": {
+        "fr": "Le breton, le gallo et moi"
+      },
+      "description": {
+        "fr": "Samedi 23 janvier 2027, 16h30 La journaliste Manon Deniau nous invite à re-découvrir la richesse des langues de Bretagne, à travers celles et ceux qui les font vivre au quotidien. Manon Deniau est tombée amoureuse de la langue bretonne : sa musicalité, son histoire, ses subtilités… Elle qui n’aurait jamais imaginé s’y intéresser, vit aujourd’hui en bilingue et même en trilingue puisqu’elle s’est entre-temps initiée au gallo. Rencontre suivie d’une séance de dédicaces de Le breton, le gallo et moi (éd. du Coin de la rue)."
+      },
+      "start": "2027-01-23T16:30:00",
+      "end": "2027-01-23T17:30:00",
+      "location": {
+        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/mdb/events/70320848_le-breton-le-gallo-et-moi"
+    },
+    {
+      "uid": "19161003",
+      "title": {
+        "fr": "Le braille à points nommés"
+      },
+      "description": {
+        "fr": "6 et 7 février 2027 Venez décoder cette écriture à 6 points avec l’équipe de la mission Accessibilité des Champs Libres. En bonus, votre prénom en braille !"
+      },
+      "start": "2027-02-06T14:00:00",
+      "end": "2027-02-07T19:00:00",
+      "location": {
+        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/19161003_le-braille-a-points-nommes-3818368"
     },
     {
       "uid": "44201464",
@@ -114,6 +162,70 @@
       "link": "https://openagenda.com/dcl/events/44201464_atelier-caviardage-2221712"
     },
     {
+      "uid": "96773564",
+      "title": {
+        "fr": "Dicterie par Les linguistes atterré.es"
+      },
+      "description": {
+        "fr": "6 et 7 février 2027 Presque une dictée, mais pas vraiment. La différence est de taille : ici, la faute n’existe pas. Le collectif des linguistes atterré·es vous invite à faire preuve de rationalité et d’inventivité, à réfléchir à la différence entre langue et orthographe, à découvrir les choix historiques qui ont modifié nos façons d’écrire le français et à imaginer l’avenir de l’orthographe. Animée par Rémi Soulé et Valentin Richard, la Dicterie propose une alternative au totem de la dictée avec un principe simple : personne ne vous juge, c’est vous qui jugez."
+      },
+      "start": "2027-02-06T15:00:00",
+      "end": "2027-02-07T16:00:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/96773564_dicterie-par-les-linguistes-atterrees"
+    },
+    {
+      "uid": "14340331",
+      "title": {
+        "fr": "On s'amuse avec Krocui"
+      },
+      "description": {
+        "fr": "Samedi 6 février 2027, 14h30, 16h00 Autour l’album Raouf de Krocui les enfants créent un petit chien plein de malice, puis ils assistent à une lecture de chantée. Deux ateliers tout en images pour plonger dans l’univers aux formes colorées de l’illustrateur. Suivis d’unelecture chanté de Krocui avec sa guitare ​ ​Dès 5 ans - L'enfant doit être accompagné d'un adulte. ​​Ticket à récupérer le jour même, à l'entrée de l'espace familles"
+      },
+      "start": "2027-02-06T14:30:00",
+      "end": "2027-02-06T16:30:00",
+      "location": {
+        "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/14340331_on-samuse-avec-krocui"
+    },
+    {
+      "uid": "45931695",
+      "title": {
+        "fr": "Bicoque Postale - Atelier animé par Gauthier David"
+      },
+      "description": {
+        "fr": "Dimanche 7 février 2027, 14h15 En lien avec l’univers de Coco Mocote, Gauthier David vous propose de transformer une enveloppe en maison colorée, de la personnaliser, puis de créer un carnet de timbres et d’envoyer votre Dès 7 ans - L'enfant doit être accompagné d'un adulte. ​Ticket à récupérer le jour même, à l'entrée de l'espace familles"
+      },
+      "start": "2027-02-07T14:15:00",
+      "end": "2027-02-07T15:30:00",
+      "location": {
+        "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/45931695_bicoque-postale-atelier-anime-par-gauthier-david"
+    },
+    {
+      "uid": "1315106",
+      "title": {
+        "fr": "Concert de Flore"
+      },
+      "description": {
+        "fr": "Vendredi 22 janvier 2027, 17h30 Artiste rennaise, Flore invite à une parenthèse folk et lumineuse, entre accords délicats et mélodies sensibles. Sur scène, ses chansons font l’éloge des instants rares où l’on prend le temps. Un moment intimiste et chaleureux, dans le cadre des Nuits de la Lecture, en partenariat avec le Jardin Moderne."
+      },
+      "start": "2027-01-22T17:30:00",
+      "end": "2027-01-22T18:15:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/c26c67d27360498587d2c3774d460222.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/1315106_concert-de-flore-6276651"
+    },
+    {
       "uid": "43828236",
       "title": {
         "fr": "Pause Piano - Spéciale Conservatoire"
@@ -126,8 +238,24 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/dca68273f34b4a358fe9555e9b1a1cea.base.image.jpg",
+      "image": "https://img.openagenda.com/main/7206e8de562348f6bad824682035fb04.base.image.jpg",
       "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
+    },
+    {
+      "uid": "98780628",
+      "title": {
+        "fr": "Café littéraire"
+      },
+      "description": {
+        "fr": "Dimanche 7 février 2027, 15h00 Spécial Jardins d'hiver Camille Laravoire de la librairie Mouche de Saint-Grégoire, et les bibliothécaires des Champs Libres vous présentent une sélection de livres coups de cœur parus en 2026."
+      },
+      "start": "2027-02-07T15:00:00",
+      "end": "2027-02-07T16:00:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/98780628_cafe-litteraire-7205310"
     },
     {
       "uid": "60759747",
@@ -162,22 +290,6 @@
       "link": "https://openagenda.com/dcl/events/22892167_promenade-litteraire-avec-phoebe-hadjimarkos-clarke"
     },
     {
-      "uid": "47051004",
-      "title": {
-        "fr": "Au bout du fil, lectures impromptues"
-      },
-      "description": {
-        "fr": "6 et 7 février 2027 Laissez-vous surprendre par ce qui vous attend au bout du fil. L’avez-vous remarqué ? Un équipage insolite déambule et vous propose d’embarquer pour une courte lecture à partir d’un mot mystère !"
-      },
-      "start": "2027-02-06T14:00:00",
-      "end": "2027-02-07T19:00:00",
-      "location": {
-        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/47051004_au-bout-du-fil-lectures-impromptues-8422456"
-    },
-    {
       "uid": "70906567",
       "title": {
         "fr": "Promenade littéraire avec Gaspard Koenig"
@@ -194,132 +306,20 @@
       "link": "https://openagenda.com/dcl/events/70906567_promenade-litteraire-avec-gaspard-koenig"
     },
     {
-      "uid": "9683303",
+      "uid": "47051004",
       "title": {
-        "fr": "RDV4C Japonais"
+        "fr": "Au bout du fil, lectures impromptues"
       },
       "description": {
-        "fr": "17 septembre 2026 - 17 juin 2027, certains jeudis Les RDV4C (Convivialité • Coopération • Capacités • Communs) ​ ​Se donner rendez-vous aux Champs Libres pour le plaisir de partager des savoirs (et un bon moment ensemble). Débutants ou confirmés, venez parler en japonais et en français avec nous ! 初心者でも上級者でも、日本語とフランス語で一緒に話しましょう！"
+        "fr": "6 et 7 février 2027 Laissez-vous surprendre par ce qui vous attend au bout du fil. L’avez-vous remarqué ? Un équipage insolite déambule et vous propose d’embarquer pour une courte lecture à partir d’un mot mystère !"
       },
-      "start": "2026-09-17T12:30:00",
-      "end": "2027-06-17T14:30:00",
+      "start": "2027-02-06T14:00:00",
+      "end": "2027-02-07T19:00:00",
       "location": {
-        "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
       "image": null,
-      "link": "https://openagenda.com/rdv4c/events/9683303_rdv4c-japonais"
-    },
-    {
-      "uid": "83824272",
-      "title": {
-        "fr": "Parlons ciné spécial Travelling et cinéma italien"
-      },
-      "description": {
-        "fr": "Jeudi 18 février 2027, 17h30 Venez échanger vos coups de cœur et partagez votre amour du cinéma autour de ce rendez-vous convivial et participatif ! Au programme : discussions et bandes-annonces, entre passionnés ou simplement curieux. Pour cette séance spéciale dans le cadre du festival Travelling : un thème : le cinéma italien ! ​Films récents ou cultes, séries, courts métrages, … tous les genres et les époques sont les bienvenus !"
-      },
-      "start": "2027-02-18T17:30:00",
-      "end": "2027-02-18T18:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/584b3450325b4533a0217f10dcf4e45d.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/83824272_parlons-cine-special-travelling-et-cinema-italien"
-    },
-    {
-      "uid": "72157573",
-      "title": {
-        "fr": "La petite visite du musée"
-      },
-      "description": {
-        "fr": "21 octobre - 31 décembre Partez à la découverte d'une Bretagne peuplée d'animaux ! Une visite adaptée aux plus jeunes pour découvrir le musée autrement. Pour les enfants accompagnés de 3 à 5 ans. ​ ​Sans réservation, dans la limite des places disponibles. Tickets à retirer à l'accueil du musée le jour même."
-      },
-      "start": "2026-10-21T10:30:00",
-      "end": "2026-12-31T11:20:00",
-      "location": {
-        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/fa0c9c4623c642e79b4ddcd0f653eb02.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/72157573_la-petite-visite-du-musee"
-    },
-    {
-      "uid": "65843416",
-      "title": {
-        "fr": "Championnes !"
-      },
-      "description": {
-        "fr": "Dimanche 24 janvier 2027, 16h00 A Guingamp, l’histoire de la section féminine de football commence en 1971, à l’usine Chaffoteaux de Saint-Brieuc. 50 ans plus tard, Josette, Babette et Boubouche, les pionnières du football féminin en Bretagne, rencontrent la jeune génération. Les jeunes racontent leurs réalités, les anciennes se remémorent les leurs : mêmes résistances, mêmes élans, et la sensation de devoir toujours recommencer le combat, un lien se tisse. ​ Projection suivie d'une rencontre avec la réalisatrice, Morgane Lincy Fercot, Josette André et Isabelle Le Boulch, dite Boubouche, les protagonistes du film. ​ (Morgane LIncy Fercot, 52 min, France, 2026)"
-      },
-      "start": "2027-01-24T16:00:00",
-      "end": "2027-01-24T17:45:00",
-      "location": {
-        "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/fc8f526def2045079446ac16f1b16630.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/65843416_championnes-2075455"
-    },
-    {
-      "uid": "56555908",
-      "title": {
-        "fr": "Une histoire de Bretagne de la Préhistoire à la Révolution"
-      },
-      "description": {
-        "fr": "18 octobre 2026 - 11 juillet 2027 A quelle époque les premières populations s'installent dans la région ? D'où viennent les menhirs ? Qui était Anne de Bretagne ? Pour le découvrir, laissez-vous embarquer dans la riche histoire de la Bretagne, de la Préhistoire à la Révolution."
-      },
-      "start": "2026-10-18T14:30:00",
-      "end": "2027-07-11T17:15:00",
-      "location": {
-        "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/d3feb13dc4a04a069824bdf17a615825.base.image.jpg",
-      "link": "https://openagenda.com/mdb/events/56555908_une-histoire-de-bretagne-de-la-prehistoire-a-la-revolution-835076"
-    },
-    {
-      "uid": "37028623",
-      "title": {
-        "fr": "Pick me, choose me, love me"
-      },
-      "description": {
-        "fr": "Mercredi 16 décembre, 18h30 _\"Toi, t'es pas comme les autres filles\"_ : est-ce vraiment un compliment ? Maud Le Rest , journaliste et autrice d'un livre du même nom aux éditions La Meute, vient discuter des \"pick-me\" : ces comportements qui consistent à dénigrer d’autres femmes pour mieux se démarquer auprès des hommes. L’occasion d’interroger des réflexes parfois bien ancrés, mais aussi d’explorer ce qui rapproche les femmes : la sororité et l’amitié. ​ ​Rencontre suivie d’une séance de dédicaces avec la librairie Comment dire. ​"
-      },
-      "start": "2026-12-16T18:30:00",
-      "end": "2026-12-16T19:30:00",
-      "location": {
-        "name": "Café des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/83ff6c4d26cb4b26b613700d66186be1.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/37028623_pick-me-choose-me-love-me"
-    },
-    {
-      "uid": "5423950",
-      "title": {
-        "fr": "Les vidéos du mercredi"
-      },
-      "description": {
-        "fr": "21 octobre 2026 - 28 avril 2027, certains mercredis Une projection dédiée au jeune public (à partir de 3 ans). Des films d'animation et des courts métrages pour faire rêver les enfants. Une sélection de films réalisée par les bibliothécaires spécialistes du cinéma jeunesse vous est proposée au 6ème étage de la bibliothèque."
-      },
-      "start": "2026-10-21T10:30:00",
-      "end": "2027-04-28T11:15:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/7d4ea70174044226a09f505b3275e9ba.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/5423950_les-videos-du-mercredi-7888181"
-    },
-    {
-      "uid": "46561996",
-      "title": {
-        "fr": "Les vidéos du mercredi"
-      },
-      "description": {
-        "fr": "2 septembre 2026 - 16 juin 2027, certains mercredis Une projection dédiée au jeune public (à partir de 3 ans). Des films d'animation et des courts métrages pour faire rêver les enfants. Une sélection de films réalisée par les bibliothécaires spécialistes du cinéma jeunesse vous est proposée au 6ème étage de la bibliothèque."
-      },
-      "start": "2026-09-02T15:30:00",
-      "end": "2027-06-16T16:15:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 6e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/9be45f658762409f90df11688e3368b6.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/46561996_les-videos-du-mercredi-7477525"
+      "link": "https://openagenda.com/dcl/events/47051004_au-bout-du-fil-lectures-impromptues-8422456"
     }
   ]
 }
