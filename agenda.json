@@ -34,22 +34,6 @@
       "link": "https://openagenda.com/dcl/events/95983858_jdh27-promenade-litteraire-avec-luce-perez-tejedor"
     },
     {
-      "uid": "8458632",
-      "title": {
-        "fr": "Visite tactile de l'exposition Fourmis"
-      },
-      "description": {
-        "fr": "Jeudi 17 décembre, 17h30 À destination des personnes aveugles et malvoyantes Du sous-sol à la cime des arbres, les fourmis peuplent notre environnement et sont plusieurs millions de milliards d’individus sur Terre ! Mais, c’est quoi une fourmi ? Cette exposition vous présente cet insecte et ses incroyables comportements collectifs : sa fascinante organisation, l’importance de son rôle dans les écosystèmes et son pouvoir d’adaptabilité. Apparues il y a 120 millions d’années, les fourmis ont un ancêtre commun avec les guêpes. Aujourd’hui très nombreuses, elles se sont développées dans le monde entier et sont présentes sur toutes les terres émergées de la planète. Frédérique, médiatrice scientifique de l’Espace des Sciences, vous propose une visite tactile de l’exposition. ​Sur réservation."
-      },
-      "start": "2026-12-17T17:30:00",
-      "end": "2026-12-17T18:30:00",
-      "location": {
-        "name": "Espace des sciences - Salles d'exposition - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/8458632_visite-tactile-de-lexposition-fourmis"
-    },
-    {
       "uid": "54168252",
       "title": {
         "fr": "De Condate à Rennes"
@@ -320,6 +304,22 @@
       },
       "image": null,
       "link": "https://openagenda.com/dcl/events/60759747_promenade-litteraire-avec-falmares"
+    },
+    {
+      "uid": "22892167",
+      "title": {
+        "fr": "Promenade littéraire avec Phoebe Hadjimarkos-Clarke"
+      },
+      "description": {
+        "fr": "Vendredi 5 février 2027, 18h00 Durant 30 minutes, Phoebe Hadjimarkos-Clarke emmène un petit groupe de visiteurs dans les rayons de la bibliothèque, et confie ses coups de cœur. Sur inscription le jour même, dans le hall à l'accueil Jardins d'hiver."
+      },
+      "start": "2027-02-05T18:00:00",
+      "end": "2027-02-05T18:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/22892167_promenade-litteraire-avec-phoebe-hadjimarkos-clarke"
     }
   ]
 }
