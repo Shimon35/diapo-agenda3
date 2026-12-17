@@ -14,7 +14,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/87ed9a9b727340baab359bd6c3d0f37a.base.image.jpg",
+      "image": "https://img.openagenda.com/main/a92d0ef1d25d4851804343dc4778a986.base.image.jpg",
       "link": "https://openagenda.com/bib/events/11747955_pochettes-vinyles-surprises-rencontre-parlons-cine-5374907"
     },
     {
@@ -78,7 +78,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/df0f06c7b667417c8d3dfae017bc222c.base.image.jpg",
+      "image": "https://img.openagenda.com/main/f413c671e29841dea6bf9a116e51bd79.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
     },
     {
@@ -94,7 +94,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/0b8c1c4530484afd94ce6198fe3532bd.base.image.jpg",
+      "image": "https://img.openagenda.com/main/1d723e087cef4aef80573bd1a59ba125.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
     },
     {
@@ -110,8 +110,40 @@
       "location": {
         "name": "Musée de Bretagne - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/b0b02a4cb101462abc3f19143677c322.base.image.jpg",
+      "image": "https://img.openagenda.com/main/4e915f5cd2ea4ac396f7415df32d3be4.base.image.jpg",
       "link": "https://openagenda.com/mdb/events/43417040_bulle-en-tete-lhistoire-de-lubin"
+    },
+    {
+      "uid": "85657350",
+      "title": {
+        "fr": "Médias de proximité : quels constats ? Quels défis ?"
+      },
+      "description": {
+        "fr": "Vendredi 15 janvier 2027, 17h30 En 2026, Reporters sans frontières publie « France : l’info locale en 1ère ligne ». Le rapport sans appel alerte sur les diff icultés des médias de proximité qui représentent pourtant un indispensable contre-pouvoir. Anne Bocandé et Laure Chauvel, journalistes et autrices du rapport, échangent sur les contraintes économiques et les pressions politiques qui fragilisent la presse locale. Elles nous éclairent sur le rôle essentiel des médias et des journalistes en France."
+      },
+      "start": "2027-01-15T17:30:00",
+      "end": "2027-01-15T18:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/9e1d53a0841142c2afbc80c11be033a8.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/85657350_medias-de-proximite-quels-constats-quels-defis"
+    },
+    {
+      "uid": "69516156",
+      "title": {
+        "fr": "Écrire ensemble avec le Squat d'écriture"
+      },
+      "description": {
+        "fr": "6 et 7 février 2027 Ici pas de contrainte, tous les projets, professionnels ou amateurs, sont les bienvenus : romans, traductions, essais, fan fictions, poésies, nouvelles, documentaires, écriture automatique… Le squat d’écriture qui se réunit régulièrement aux Champs Libres est un groupe d’autrices et d’auteurs qui aiment partager des moments conviviaux d’écriture commune."
+      },
+      "start": "2027-02-06T14:00:00",
+      "end": "2027-02-07T19:00:00",
+      "location": {
+        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/69516156_ecrire-ensemble-avec-le-squat-decriture"
     },
     {
       "uid": "70320848",
@@ -194,6 +226,22 @@
       "link": "https://openagenda.com/dcl/events/14340331_on-samuse-avec-krocui"
     },
     {
+      "uid": "32165107",
+      "title": {
+        "fr": "La bibliothèque de Coco - Atelier animé par Marie Caudry"
+      },
+      "description": {
+        "fr": "Dimanche 7 février 2027, 14h30 Au menu, des petits carnets à créer et à remplir d’histoires rigolotes, d’émotions et de dessins surprenants. En compagnie de Marie Caudry, illustratrice de Coco Mocote, découpez, dessinez et laissez parler votre imagination. ​​Dès 5 ans - L'enfant doit être accompagné d'un adulte. Ticket pour l'atelier à récupérer directement à l'entrée de l'espace familles."
+      },
+      "start": "2027-02-07T14:30:00",
+      "end": "2027-02-07T15:30:00",
+      "location": {
+        "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": null,
+      "link": "https://openagenda.com/dcl/events/32165107_la-bibliotheque-de-coco-atelier-anime-par-marie-caudry"
+    },
+    {
       "uid": "45931695",
       "title": {
         "fr": "Bicoque Postale - Atelier animé par Gauthier David"
@@ -210,22 +258,6 @@
       "link": "https://openagenda.com/dcl/events/45931695_bicoque-postale-atelier-anime-par-gauthier-david"
     },
     {
-      "uid": "1315106",
-      "title": {
-        "fr": "Concert de Flore"
-      },
-      "description": {
-        "fr": "Vendredi 22 janvier 2027, 17h30 Artiste rennaise, Flore invite à une parenthèse folk et lumineuse, entre accords délicats et mélodies sensibles. Sur scène, ses chansons font l’éloge des instants rares où l’on prend le temps. Un moment intimiste et chaleureux, dans le cadre des Nuits de la Lecture, en partenariat avec le Jardin Moderne."
-      },
-      "start": "2027-01-22T17:30:00",
-      "end": "2027-01-22T18:15:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/c26c67d27360498587d2c3774d460222.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/1315106_concert-de-flore-6276651"
-    },
-    {
       "uid": "43828236",
       "title": {
         "fr": "Pause Piano - Spéciale Conservatoire"
@@ -238,8 +270,24 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/7206e8de562348f6bad824682035fb04.base.image.jpg",
+      "image": "https://img.openagenda.com/main/1c40bdb47eea4a42aea29b4ff7d612c5.base.image.jpg",
       "link": "https://openagenda.com/bib/events/43828236_pause-piano-speciale-conservatoire"
+    },
+    {
+      "uid": "1315106",
+      "title": {
+        "fr": "Concert de Flore"
+      },
+      "description": {
+        "fr": "Vendredi 22 janvier 2027, 17h30 Artiste rennaise, Flore invite à une parenthèse folk et lumineuse, entre accords délicats et mélodies sensibles. Sur scène, ses chansons font l’éloge des instants rares où l’on prend le temps. Un moment intimiste et chaleureux, dans le cadre des Nuits de la Lecture, en partenariat avec le Jardin Moderne."
+      },
+      "start": "2027-01-22T17:30:00",
+      "end": "2027-01-22T18:15:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/4197023a0c5e46aebf0e9d0233305781.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/1315106_concert-de-flore-6276651"
     },
     {
       "uid": "98780628",
@@ -263,63 +311,15 @@
         "fr": "Promenade littéraire avec Falmarès"
       },
       "description": {
-        "fr": "Vendredi 5 février 2027, 17h30 Durant 30 minutes, Falmarès emmène un petit groupe de visiteurs dans les rayons de la bibliothèque, et confie ses coups de cœur. Sur inscription le jour même, dans le hall à l'accueil Jardins d'hiver."
+        "fr": "Vendredi 5 février 2027, 16h30 Durant 30 minutes, Falmarès emmène un petit groupe de visiteurs dans les rayons de la bibliothèque, et confie ses coups de cœur. Sur inscription le jour même, dans le hall à l'accueil Jardins d'hiver."
       },
-      "start": "2027-02-05T17:30:00",
-      "end": "2027-02-05T18:00:00",
+      "start": "2027-02-05T16:30:00",
+      "end": "2027-02-05T17:00:00",
       "location": {
         "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
       "image": null,
       "link": "https://openagenda.com/dcl/events/60759747_promenade-litteraire-avec-falmares"
-    },
-    {
-      "uid": "22892167",
-      "title": {
-        "fr": "Promenade littéraire avec Phoebe Hadjimarkos-Clarke"
-      },
-      "description": {
-        "fr": "Vendredi 5 février 2027, 15h45 Durant 30 minutes, Phoebe Hadjimarkos-Clarke emmène un petit groupe de visiteurs dans les rayons de la bibliothèque, et confie ses coups de cœur. Sur inscription le jour même, dans le hall à l'accueil Jardins d'hiver."
-      },
-      "start": "2027-02-05T15:45:00",
-      "end": "2027-02-05T16:15:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/22892167_promenade-litteraire-avec-phoebe-hadjimarkos-clarke"
-    },
-    {
-      "uid": "70906567",
-      "title": {
-        "fr": "Promenade littéraire avec Gaspard Koenig"
-      },
-      "description": {
-        "fr": "Vendredi 5 février 2027, 14h15 Durant 30 minutes, Gaspard Koenig emmène un petit groupe de visiteurs dans les rayons de la bibliothèque, et confie ses coups de cœur. Sur inscription le jour même, dans le hall à l'accueil Jardins d'hiver."
-      },
-      "start": "2027-02-05T14:15:00",
-      "end": "2027-02-05T14:45:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/70906567_promenade-litteraire-avec-gaspard-koenig"
-    },
-    {
-      "uid": "47051004",
-      "title": {
-        "fr": "Au bout du fil, lectures impromptues"
-      },
-      "description": {
-        "fr": "6 et 7 février 2027 Laissez-vous surprendre par ce qui vous attend au bout du fil. L’avez-vous remarqué ? Un équipage insolite déambule et vous propose d’embarquer pour une courte lecture à partir d’un mot mystère !"
-      },
-      "start": "2027-02-06T14:00:00",
-      "end": "2027-02-07T19:00:00",
-      "location": {
-        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/47051004_au-bout-du-fil-lectures-impromptues-8422456"
     }
   ]
 }
