@@ -14,13 +14,13 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/b406f836256a42e5a24b7f3a126f6ba7.base.image.jpg",
+      "image": "https://img.openagenda.com/main/7efbc9fa4f114ababae5eac03937c9b9.base.image.jpg",
       "link": "https://openagenda.com/bib/events/11747955_pochettes-vinyles-surprises-rencontre-parlons-cine-5374907"
     },
     {
       "uid": "95983858",
       "title": {
-        "fr": "JDH27 - Promenade littéraire avec Luce Perez-Tejedor"
+        "fr": "Promenade littéraire avec Luce Perez-Tejedor"
       },
       "description": {
         "fr": "Dimanche 7 février 2027, 14h15 Luce Perez-Tejedor emmène un petit groupe de visiteurs dans les rayons de la bibliothèque et confie ses coups de cœur. ​ ​Sur inscription le jour même, à l’accueil du festival dans le hall."
@@ -30,8 +30,56 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/8e3234dca7554bcaae55caf21ba25e01.base.image.jpg",
+      "image": "https://img.openagenda.com/main/4faa206d6b704349b3db2d874d870cda.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/95983858_jdh27-promenade-litteraire-avec-luce-perez-tejedor"
+    },
+    {
+      "uid": "28178665",
+      "title": {
+        "fr": "Rendez-Vous au Jardin d'hiver de Rachida Brakni"
+      },
+      "description": {
+        "fr": "Dimanche 7 février 2027, 15h15 L’autrice Rachida Brakni partage, à travers une sélection de livres, ses conseils de lecture. Sur inscription le jour même, à l'accueil de festival dans le hall."
+      },
+      "start": "2027-02-07T15:15:00",
+      "end": "2027-02-07T16:00:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/1b2de9b5e182459eba81ee243e0af4f9.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/28178665_rendez-vous-au-jardin-dhiver-de-rachida-brakni"
+    },
+    {
+      "uid": "84970106",
+      "title": {
+        "fr": "Rendez-vous au Jardin d'hiver de Lucie Rico"
+      },
+      "description": {
+        "fr": "Samedi 6 février 2027, 17h00 Lucie Rico partage, à travers une sélection de livres, ses conseils de lecture. Sur inscription le jour même, à l'accueil de festival dans le hall."
+      },
+      "start": "2027-02-06T17:00:00",
+      "end": "2027-02-06T17:45:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/dcb0ead49abf4189b07122f251a020ce.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/84970106_rendez-vous-au-jardin-dhiver-de-lucie-rico"
+    },
+    {
+      "uid": "79585581",
+      "title": {
+        "fr": "Rendez-vous au Jardin d'hiver de Gaspard Koenig"
+      },
+      "description": {
+        "fr": "Samedi 6 février 2027, 14h30 Gaspard Koenig partage, à travers une sélection de livres, ses conseils de lecture. Sur inscription le jour même, à l'accueil de festival dans le hall."
+      },
+      "start": "2027-02-06T14:30:00",
+      "end": "2027-02-06T15:15:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/baca2b515ac44ffaa32a9b74d025c8c0.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/79585581_rendez-vous-au-jardin-dhiver-de-gaspard-koenig"
     },
     {
       "uid": "54168252",
@@ -62,24 +110,8 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/bbf9c9e255e04e94b69dd48b78854864.base.image.jpg",
+      "image": "https://img.openagenda.com/main/0467a89154ef4d75981e1198f2c47221.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
-    },
-    {
-      "uid": "24521250",
-      "title": {
-        "fr": "Résistances affectives"
-      },
-      "description": {
-        "fr": "Vendredi 29 janvier 2027, 17h30 Comment et pourquoi les émotions et les relations deviennent-elles des formes de résistance ? De Baltimore à Téhéran, de Buenos Aires à Delhi, l’anthropologue Chowra Makaremi analyse la façon dont les émotions et les liens intimes ont nourri et continuent de nourrir les soulèvements. De l’intime au collectif, qu’est-ce que nos vulnérabilités, nos colères ou nos attachements font à la politique ? Rencontre suivie d’une séance de dédicaces de Résistances affectives (éd. La Découverte)."
-      },
-      "start": "2027-01-29T17:30:00",
-      "end": "2027-01-29T18:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/c1d1d1139c4c4842ae836c62a846c054.base.image.jpg",
-      "link": "https://openagenda.com/bib/events/24521250_resistances-affectives"
     },
     {
       "uid": "81998730",
@@ -94,8 +126,24 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/d736bf95767e460181bf6beeb2eb947c.base.image.jpg",
+      "image": "https://img.openagenda.com/main/e89226648e7f45c49238e2bca3f54d08.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
+    },
+    {
+      "uid": "24521250",
+      "title": {
+        "fr": "Résistances affectives"
+      },
+      "description": {
+        "fr": "Vendredi 29 janvier 2027, 17h30 Comment et pourquoi les émotions et les relations deviennent-elles des formes de résistance ? De Baltimore à Téhéran, de Buenos Aires à Delhi, l’anthropologue Chowra Makaremi analyse la façon dont les émotions et les liens intimes ont nourri et continuent de nourrir les soulèvements. De l’intime au collectif, qu’est-ce que nos vulnérabilités, nos colères ou nos attachements font à la politique ? Rencontre suivie d’une séance de dédicaces de Résistances affectives (éd. La Découverte)."
+      },
+      "start": "2027-01-29T17:30:00",
+      "end": "2027-01-29T18:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/fa7e0f0f590240eebfd3f562fe5b294e.base.image.jpg",
+      "link": "https://openagenda.com/bib/events/24521250_resistances-affectives"
     },
     {
       "uid": "85657350",
@@ -110,7 +158,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/d048a219fc5e47e8adc0a8c5f3df1bf6.base.image.jpg",
+      "image": "https://img.openagenda.com/main/bdffa8831b7d4580b9027971caddb7ca.base.image.jpg",
       "link": "https://openagenda.com/bib/events/85657350_medias-de-proximite-quels-constats-quels-defis"
     },
     {
@@ -130,19 +178,35 @@
       "link": "https://openagenda.com/mdb/events/70320848_le-breton-le-gallo-et-moi"
     },
     {
-      "uid": "86581434",
+      "uid": "70646060",
       "title": {
-        "fr": "Présentation Flash de Presque Lune"
+        "fr": "Concert dessiné des éditions Presque Lune"
       },
       "description": {
-        "fr": "5 - 7 février 2027 Par Ivan Apostolo et Cécile Sollier. ​En lien avec l’exposition des illustrations d’Ulysse Gry, découvrez le travail de la maison d’édition Presque Lune."
+        "fr": "Dimanche 7 février 2027, 16h00 Découvrez le travail de création d’Ulysse Gry mis en musique par Merlin Apostolo, Ivan Apostolo et Elie Cardinal dans une atmosphère dystopique où l’électro se mêle au trip hop, au hip-h Une succession de tableaux issus de la série Un Monde en Pièces présente les personnages clés de la BD, comme autant de scènes et d’ambiances qui se succèdent."
+      },
+      "start": "2027-02-07T16:00:00",
+      "end": "2027-02-07T17:00:00",
+      "location": {
+        "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/e0e28426984e4144ac55f4e153cfc0cd.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/70646060_concert-dessine-des-editions-presque-lune"
+    },
+    {
+      "uid": "86581434",
+      "title": {
+        "fr": "Presque Lune édition"
+      },
+      "description": {
+        "fr": "5 - 7 février 2027 Présentation de Presque Lune par Ivan Apostolo et Cécile Sollier. ​En lien avec l’exposition des illustrations d’Ulysse Gry, découvrez le travail de la maison d’édition Presque Lune."
       },
       "start": "2027-02-05T17:00:00",
       "end": "2027-02-07T16:00:00",
       "location": {
         "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/89d808bf5b6b4661ac9dfb49b9d45208.base.image.jpg",
+      "image": "https://img.openagenda.com/main/ef9284fb753a4966b6d27101d8dd5f57.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/86581434_presentation-flash-de-presque-lune"
     },
     {
@@ -158,7 +222,7 @@
       "location": {
         "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/6f420739ee004e09ab0de9e9fb0f4734.base.image.jpg",
+      "image": "https://img.openagenda.com/main/624c4b79fbf8499da6d7b1522e3b078c.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/97536128_lhistoire-des-echecs-dans-le-monde"
     },
     {
@@ -174,13 +238,13 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/8d80c65c418549e9903c5183a500c54e.base.image.jpg",
+      "image": "https://img.openagenda.com/main/72130b5383cf4772b1f491f58627dfd9.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/45806166_contre-la-morte-lecture-musicale-de-nathalie-burel"
     },
     {
       "uid": "70935454",
       "title": {
-        "fr": "La main rivière - Lecture musicale avec Marie Pavlenko et Maëva Le Berre"
+        "fr": "La main rivière - Avec Marie Pavlenko et Maëva Le Berre"
       },
       "description": {
         "fr": "Samedi 6 février 2027, 15h00 « Un jour je serai un renard », murmure Marie Pavlenko au détour d’un poème. Et si cette prière avait déjà été exaucée ? Car, à la lecture de La main rivière, une chose est sûre : l’autrice sent les pulsations de la terre, l’eau des fleuves coule dans ses veines, et les arbres constituent son habitat. C’est en symbiose avec la nature qu’elle écrit, se sentant appartenir à la grande espèce du vivant bien plus qu’à l’espèce humaine. Accompagnée par la violoncelliste Maëva Le Berre, Marie Pavlenko livre une ode à tout ce qui vit, respire et résiste. ​ ​Lecture suivie d'une séance de dédicaces."
@@ -190,7 +254,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/a6b9bb89fafc43079b9bbe2cd4c776cc.base.image.jpg",
+      "image": "https://img.openagenda.com/main/39afd4dc658943aeb172c2e2e16f7744.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/70935454_la-main-riviere-lecture-musicale-avec-marie-pavlenko-et-maeva-le-berre"
     },
     {
@@ -206,7 +270,7 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/07ce9839c1064766b6471b327f593a48.base.image.jpg",
+      "image": "https://img.openagenda.com/main/b14728f17ed647aa91d9ff9fc32d5e91.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/60255483_lamant-de-la-chine-du-nord-lecture-musicale-de-marie-modiano-et-laure-adler"
     },
     {
@@ -222,7 +286,7 @@
       "location": {
         "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/621a415a17ed423f969f649f3de2fa43.base.image.jpg",
+      "image": "https://img.openagenda.com/main/4752c6de435f436cb39c20be6b7f4c7a.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/46243241_concert-darthur-ely"
     },
     {
@@ -238,7 +302,7 @@
       "location": {
         "name": "Hors les murs - Les Champs Libres - 10 Cours des Alliés  - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/cd6d6244e5ea48298d917c8493f0d403.base.image.jpg",
+      "image": "https://img.openagenda.com/main/372a2588e0134e75b5ba2c3eabf23a7f.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/35907389_hurler-sans-bruit-la-douleur-silencieuse-des-femmes-rencontre-avec-mathilde-beaussault"
     },
     {
@@ -254,72 +318,8 @@
       "location": {
         "name": "Hors les murs - Les Champs Libres - 10 Cours des Alliés  - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/4220239964b04e6ba3706a04fa3f05d9.base.image.jpg",
+      "image": "https://img.openagenda.com/main/46a2a788e69f48ba9d6255e273b9e63e.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/53949362_entre-deux-eaux-rencontre-avec-vincent-message"
-    },
-    {
-      "uid": "69516156",
-      "title": {
-        "fr": "Écrire ensemble avec le Squat d'écriture"
-      },
-      "description": {
-        "fr": "6 et 7 février 2027 Ici pas de contrainte, tous les projets, professionnels ou amateurs, sont les bienvenus : romans, traductions, essais, fan fictions, poésies, nouvelles, documentaires, écriture automatique… Le squat d’écriture qui se réunit régulièrement aux Champs Libres est un groupe d’autrices et d’auteurs qui aiment partager des moments conviviaux d’écriture commune."
-      },
-      "start": "2027-02-06T14:00:00",
-      "end": "2027-02-07T19:00:00",
-      "location": {
-        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/69516156_ecrire-ensemble-avec-le-squat-decriture"
-    },
-    {
-      "uid": "19161003",
-      "title": {
-        "fr": "Le braille à points nommés"
-      },
-      "description": {
-        "fr": "6 et 7 février 2027 Venez décoder cette écriture à 6 points avec l’équipe de la mission Accessibilité des Champs Libres. En bonus, votre prénom en braille !"
-      },
-      "start": "2027-02-06T14:00:00",
-      "end": "2027-02-07T19:00:00",
-      "location": {
-        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": null,
-      "link": "https://openagenda.com/dcl/events/19161003_le-braille-a-points-nommes-3818368"
-    },
-    {
-      "uid": "53883806",
-      "title": {
-        "fr": "S’émanciper de sa famille - Rencontre avec Anne-Fleur Multon"
-      },
-      "description": {
-        "fr": "Dimanche 7 février 2027, 16h30 Qu’est-ce que les drames familiaux font à celles et ceux qui n’en connaissent qu’une partie ? De quoi hérite-t-on ? Étudiante à Paris, Olivia est à un moment charnière de sa vie. En quête de ses propres désirs, elle cherche à déterrer ses secrets de famille. Lorsqu’elle avait 7 ans, son grand-père a tué sa belle-mère avant de se suicider. Comme dans une longue phrase sans respiration, le livre d’Anne-Fleur Multon explore le passage à l’âge adulte et le parcours d’émancipation de nos histoires familiales. ​ ​Rencontre suivie d'une séance de dédicaces."
-      },
-      "start": "2027-02-07T16:30:00",
-      "end": "2027-02-07T17:30:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/3fb69c67113f47d8ba948b3ba526d522.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/53883806_semanciper-de-sa-famille-rencontre-avec-anne-fleur-multon"
-    },
-    {
-      "uid": "30417392",
-      "title": {
-        "fr": "Haïti, peindre le soleil - Rencontre avec Luce Perez-Tejedor"
-      },
-      "description": {
-        "fr": "Dimanche 7 février 2027, 15h00 Dans un premier roman virtuose, Luce Perez-Tejedor séduit par son écriture en emmenant ses lecteurs à la rencontre des peintres haïtiens. Au début des années 70, sur une île splendide, pauvre, en proie aux troubles politiques, une école d’art naît sous l’égide de mécènes américains, amateurs de peinture « naïve ». Les artistes haïtiens — souvent paysans — vont s’affranchir de cette tutelle et s’émanciper pour créer librement. L’autrice retrace l’histoire de ces hommes et de ces femmes passionné·es. ​ ​Rencontre suivie d'une séance de dédicaces."
-      },
-      "start": "2027-02-07T15:00:00",
-      "end": "2027-02-07T16:00:00",
-      "location": {
-        "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/f60c860fb5044c69b72676c800fdab71.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/30417392_haiti-peindre-le-soleil-rencontre-avec-luce-perez-tejedor"
     }
   ]
 }
