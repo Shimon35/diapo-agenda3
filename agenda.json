@@ -2,6 +2,22 @@
   "total": 20,
   "events": [
     {
+      "uid": "81024512",
+      "title": {
+        "fr": "Jardins d'hiver 2027"
+      },
+      "description": {
+        "fr": "5 - 7 février 2027 Jardins d'hiver est un événement gratuit de rencontre et de partage autour de la littérature, et du plaisir de lire. Au programme, pour passer des bons moments à tout âge et pour tous les goûts : rencontres avec des auteurs, lectures musicales, ateliers, spectacles, jeux, promenades littéraires..."
+      },
+      "start": "2027-02-05T12:00:00",
+      "end": "2027-02-07T19:00:00",
+      "location": {
+        "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/fddc7a339f7e40d48c45348cbb38923f.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/81024512_jardins-dhiver-2027"
+    },
+    {
       "uid": "11747955",
       "title": {
         "fr": "Pochettes [Vinyles] Surprises rencontre Parlons Ciné"
@@ -304,22 +320,6 @@
       },
       "image": "https://img.openagenda.com/main/0b398871f38d461a8c925c760342795f.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/35907389_hurler-sans-bruit-la-douleur-silencieuse-des-femmes-rencontre-avec-mathilde-beaussault"
-    },
-    {
-      "uid": "53949362",
-      "title": {
-        "fr": "Entre deux eaux - Rencontre avec Vincent Message"
-      },
-      "description": {
-        "fr": "Mardi 2 février 2027, 20h00 À la médiathèque Le Grand Logis à Bruz Avec son dernier roman, Vincent Message nous offre un thriller écologique haletant qui plonge le lecteur au cœur des mers : surpêche, effondrement de la biodiversité marine, luttes pour la protection des fonds marins. ​Un roman qui se dévore comme un polar entre suspense et cri d’alerte. Vincent Message est enseignant-chercheur en littérature à l’université Paris 8. Son œuvre interroge les grands enjeux de notre époque : la condition animale, les mutations du travail et du capitalisme et l’urgence écologique.Rencontre suivie d'une séance de dédicaces de La Folie Océan (éd. du Seuil) avec la librairie Page 5."
-      },
-      "start": "2027-02-02T20:00:00",
-      "end": "2027-02-02T21:00:00",
-      "location": {
-        "name": "Hors les murs - Les Champs Libres - 10 Cours des Alliés  - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/6fbb9f0b5f284d7f97c5ae257b499516.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/53949362_entre-deux-eaux-rencontre-avec-vincent-message"
     }
   ]
 }
