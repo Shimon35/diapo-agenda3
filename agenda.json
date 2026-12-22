@@ -14,7 +14,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/edd8c0d730764134968a3d56cf8a826b.base.image.jpg",
+      "image": "https://img.openagenda.com/main/e602b0612697430bbc06460dbd06e05e.base.image.jpg",
       "link": "https://openagenda.com/bib/events/11747955_pochettes-vinyles-surprises-rencontre-parlons-cine-5374907"
     },
     {
@@ -30,8 +30,40 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/88f264dff9f24c2eb6e3d3e088ff3928.base.image.jpg",
+      "image": "https://img.openagenda.com/main/6daa88e7b65e4c6e92f01daee8063ad4.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/95983858_jdh27-promenade-litteraire-avec-luce-perez-tejedor"
+    },
+    {
+      "uid": "34877663",
+      "title": {
+        "fr": "Promenade littéraire avec Julia Kerninon"
+      },
+      "description": {
+        "fr": "Samedi 6 février 2027, 16h00 Julia Kerninon emmène un petit groupe de visiteurs dans les rayons de la bibliothèque et confie ses coups de coeur. Sur inscription le jour même, dans le hall à l'accueil Jardins d'hiver."
+      },
+      "start": "2027-02-06T16:00:00",
+      "end": "2027-02-06T16:30:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/27468772886248e9a2db4c4bb706a1e3.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/34877663_promenade-litteraire-avec-julia-kerninon"
+    },
+    {
+      "uid": "15637540",
+      "title": {
+        "fr": "Rendez-vous au Jardin d'hiver d'Anne Godard"
+      },
+      "description": {
+        "fr": "Dimanche 7 février 2027, 17h00 L’autrice Anne Godard partage, à travers une sélection de livres, ses conseils de lecture. Sur inscription le jour même, à l'accueil de festival dans le hall."
+      },
+      "start": "2027-02-07T17:00:00",
+      "end": "2027-02-07T17:45:00",
+      "location": {
+        "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
+      },
+      "image": "https://img.openagenda.com/main/e650391a89de4c329fd9d87dd9824601.base.image.jpg",
+      "link": "https://openagenda.com/dcl/events/15637540_rendez-vous-au-jardin-dhiver-danne-godard"
     },
     {
       "uid": "28178665",
@@ -46,7 +78,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/4adf631dc4454464831ed6689f90c171.base.image.jpg",
+      "image": "https://img.openagenda.com/main/a54dd455db4f4c898a33168931a2421c.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/28178665_rendez-vous-au-jardin-dhiver-de-rachida-brakni"
     },
     {
@@ -62,7 +94,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/3690ad4f00494636b2b105f135285dc4.base.image.jpg",
+      "image": "https://img.openagenda.com/main/b2aaa22dcfd74f3fa58d898b6e92534b.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/84970106_rendez-vous-au-jardin-dhiver-de-lucie-rico"
     },
     {
@@ -78,7 +110,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 4e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/ceaf1c521c6d4d578ebad8512c4bf8f7.base.image.jpg",
+      "image": "https://img.openagenda.com/main/a536c548c35b47f2b37678fef43ffa84.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/79585581_rendez-vous-au-jardin-dhiver-de-gaspard-koenig"
     },
     {
@@ -110,7 +142,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/411058b1c98f453c95a9a6ed31184b47.base.image.jpg",
+      "image": "https://img.openagenda.com/main/fd043cbc6a594e83950da1d7fadb5a95.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/17854259_exposition-histoires-la-visite-decouverte"
     },
     {
@@ -126,7 +158,7 @@
       "location": {
         "name": "Salle Anita Conti - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/68b0e62ba3ac44cea57bdcafad060ad5.base.image.jpg",
+      "image": "https://img.openagenda.com/main/9fdc0f0cf7764bde850c1dee56ae3471.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/81998730_exposition-histoires-la-visite-avertie"
     },
     {
@@ -142,7 +174,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/bf1801c84ab14c38968ae8c4b377d4e5.base.image.jpg",
+      "image": "https://img.openagenda.com/main/2674ae44675a4db0b3f6f5a3ae3c4fa2.base.image.jpg",
       "link": "https://openagenda.com/bib/events/24521250_resistances-affectives"
     },
     {
@@ -158,7 +190,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 5e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/9d86e41e294e4dd7a73b7505aa22da6b.base.image.jpg",
+      "image": "https://img.openagenda.com/main/6bfb87d424fe40f98d90dafb95848a3a.base.image.jpg",
       "link": "https://openagenda.com/bib/events/85657350_medias-de-proximite-quels-constats-quels-defis"
     },
     {
@@ -190,13 +222,13 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/bf30c2d26a724c76a9641465be16834f.base.image.jpg",
+      "image": "https://img.openagenda.com/main/706f3f4ef6844b69993017931718a775.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/70646060_concert-dessine-des-editions-presque-lune"
     },
     {
       "uid": "86581434",
       "title": {
-        "fr": "Presque Lune édition"
+        "fr": "Presque Lune éditions"
       },
       "description": {
         "fr": "5 - 7 février 2027 Présentation de Presque Lune par Ivan Apostolo et Cécile Sollier. ​En lien avec l’exposition des illustrations d’Ulysse Gry, découvrez le travail de la maison d’édition Presque Lune."
@@ -206,7 +238,7 @@
       "location": {
         "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/674857fa09f34d87b4abf8b7d97c8a23.base.image.jpg",
+      "image": "https://img.openagenda.com/main/9f3ddbd8ffc143b2a8932f412ffc38f1.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/86581434_presentation-flash-de-presque-lune"
     },
     {
@@ -222,7 +254,7 @@
       "location": {
         "name": "Vie du citoyen - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/00475ac4d1c14ee3889b888aa139cc8f.base.image.jpg",
+      "image": "https://img.openagenda.com/main/f879806a0ab144289b96e7c312962e39.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/97536128_lhistoire-des-echecs-dans-le-monde"
     },
     {
@@ -238,7 +270,7 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/5244a51bc9b44daaad5b1cd766dfe1d7.base.image.jpg",
+      "image": "https://img.openagenda.com/main/57c5a4e814a24b58ac4c22765a8965bd.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/45806166_contre-la-morte-lecture-musicale-de-nathalie-burel"
     },
     {
@@ -254,7 +286,7 @@
       "location": {
         "name": "Bibliothèque des Champs Libres - 2e étage - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/898c1d90965e465db135180f4b9e8211.base.image.jpg",
+      "image": "https://img.openagenda.com/main/73266f90d97c4afd982e4b36347d5d3a.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/70935454_la-main-riviere-lecture-musicale-avec-marie-pavlenko-et-maeva-le-berre"
     },
     {
@@ -270,7 +302,7 @@
       "location": {
         "name": "Auditorium des Champs Libres - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/d643ab40628c4d96bb7ea5715a0493ed.base.image.jpg",
+      "image": "https://img.openagenda.com/main/32ab9d7ba27449f892a3de75ad927a5d.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/60255483_lamant-de-la-chine-du-nord-lecture-musicale-de-marie-modiano-et-laure-adler"
     },
     {
@@ -286,40 +318,8 @@
       "location": {
         "name": "Hall - Les Champs Libres - 10 cours des Alliés - 35000 RENNES"
       },
-      "image": "https://img.openagenda.com/main/fb561e1fb61849e7abd87f8c489941b9.base.image.jpg",
+      "image": "https://img.openagenda.com/main/a2a024fb48d94733bffdb515d20f13b0.base.image.jpg",
       "link": "https://openagenda.com/dcl/events/46243241_concert-darthur-ely"
-    },
-    {
-      "uid": "35907389",
-      "title": {
-        "fr": "« Hurler sans bruit » : la douleur silencieuse des femmes, avec Mathilde Beaussault"
-      },
-      "description": {
-        "fr": "Vendredi 5 février 2027, 19h00 À la médiathèque Au Pré Vert à La Chapelle-des-Fougeretz. Pour Les Saules, son premier roman salué par la critique et couronné du Grand Prix de la littérature policière en 2025, Mathilde Beaussault a puisé dans ses souvenirs d’enfance ​Dans un village breton des années 80, Marguerite, fille d’agriculteurs mutique et moquée, a « tout vu » du meurtre qui a défrayé la chronique locale. Avec La Colline, dont l’intrigue se déroule cette fois à Rennes, Mathilde Beaussault signe un roman choral et viscéral qui mêle brutalité et grâce, où personne n’est ni complètement noir ni complètement blanc. En deux romans, elle s’est imposée"
-      },
-      "start": "2027-02-05T19:00:00",
-      "end": "2027-02-05T20:00:00",
-      "location": {
-        "name": "Hors les murs - Les Champs Libres - 10 Cours des Alliés  - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/b0104e3ee6644f4f86dfa866cade3532.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/35907389_hurler-sans-bruit-la-douleur-silencieuse-des-femmes-rencontre-avec-mathilde-beaussault"
-    },
-    {
-      "uid": "53949362",
-      "title": {
-        "fr": "Entre deux eaux, avec Vincent Message"
-      },
-      "description": {
-        "fr": "Mardi 2 février 2027, 20h00 À la médiathèque Le Grand Logis à Bruz Avec son dernier roman, Vincent Message nous offre un thriller écologique haletant qui plonge le lecteur au cœur des mers : surpêche, effondrement de la biodiversité marine, luttes pour la protection des fonds marins. ​Un roman qui se dévore comme un polar entre suspense et cri d’alerte. Vincent Message est enseignant-chercheur en littérature à l’université Paris 8. Son œuvre interroge les grands enjeux de notre époque : la condition animale, les mutations du travail et du capitalisme et l’urgence écologique.Rencontre suivie d'une séance de dédicaces de La Folie Océan (éd. du Seuil) avec la librairie Page 5."
-      },
-      "start": "2027-02-02T20:00:00",
-      "end": "2027-02-02T21:00:00",
-      "location": {
-        "name": "Hors les murs - Les Champs Libres - 10 Cours des Alliés  - 35000 RENNES"
-      },
-      "image": "https://img.openagenda.com/main/4bade80ac4a349c8bf40226645616d23.base.image.jpg",
-      "link": "https://openagenda.com/dcl/events/53949362_entre-deux-eaux-rencontre-avec-vincent-message"
     }
   ]
 }
